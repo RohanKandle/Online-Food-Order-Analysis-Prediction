@@ -1,0 +1,1001 @@
+order_id,order_date,city,cuisine,platform,payment_method,weather,order_amount,delivery_time_min,rating,discount_percent,is_weekend,order_status
+ORD00001,2023-01-01 00:00:00,Kolhapur,Continental,Uber Eats,Credit Card,Windy,118.24,53,5,26.8,0,Pending
+ORD00002,2023-01-01 06:00:00,Nashik,Mughlai,Dunzo,Cash on Delivery,Windy,119.87,86,3,20.7,0,Delivered
+ORD00003,2023-01-01 12:00:00,Aurangabad,Indian,Zomato,Wallet,Sunny,1261.15,77,2,8.5,0,Cancelled
+ORD00004,2023-01-01 18:00:00,Kolhapur,Indian,Dunzo,Wallet,Rainy,1124.97,78,3,20.8,1,Cancelled
+ORD00005,2023-01-02 00:00:00,Nagpur,Indian,Dunzo,Credit Card,Cloudy,597.06,75,5,9.2,1,Delivered
+ORD00006,2023-01-02 06:00:00,Solapur,South Indian,Uber Eats,UPI,Sunny,1077.64,68,4,22.8,0,Delivered
+ORD00007,2023-01-02 12:00:00,Aurangabad,Fast Food,Dunzo,Cash on Delivery,Sunny,653.29,87,4,18.6,0,Delivered
+ORD00008,2023-01-02 18:00:00,Aurangabad,South Indian,Uber Eats,Wallet,Sunny,1434.06,72,4,2.3,1,Delivered
+ORD00009,2023-01-03 00:00:00,Kolhapur,Fast Food,Swiggy,Credit Card,Windy,1453.87,70,4,15.4,1,Cancelled
+ORD00010,2023-01-03 06:00:00,Pune,Desserts,Swiggy,Wallet,Rainy,649.91,48,3,10.3,0,Delivered
+ORD00011,2023-01-03 12:00:00,Nagpur,South Indian,Uber Eats,Cash on Delivery,Rainy,1295.91,45,4,9.9,1,Cancelled
+ORD00012,2023-01-03 18:00:00,Kolhapur,South Indian,Swiggy,Cash on Delivery,Cloudy,1182.32,66,5,18.1,0,Delivered
+ORD00013,2023-01-04 00:00:00,Nagpur,Continental,Zomato,Debit Card,Rainy,534.0,15,5,9.7,1,Delivered
+ORD00014,2023-01-04 06:00:00,Nagpur,Italian,Dunzo,Credit Card,Rainy,424.86,69,5,23.3,0,Delivered
+ORD00015,2023-01-04 12:00:00,Solapur,South Indian,Zomato,Cash on Delivery,Sunny,741.53,36,5,2.1,0,Delivered
+ORD00016,2023-01-04 18:00:00,Aurangabad,Continental,Dunzo,Debit Card,Sunny,1193.89,54,4,19.8,1,Delivered
+ORD00017,2023-01-05 00:00:00,Nashik,Chinese,Swiggy,Debit Card,Windy,1444.23,15,4,24.3,0,Cancelled
+ORD00018,2023-01-05 06:00:00,Solapur,Italian,Zomato,Wallet,Sunny,1169.01,79,5,20.2,1,Delivered
+ORD00019,2023-01-05 12:00:00,Solapur,Desserts,Swiggy,Wallet,Sunny,1297.29,77,5,14.9,0,Cancelled
+ORD00020,2023-01-05 18:00:00,Nagpur,South Indian,Dunzo,Debit Card,Sunny,944.29,68,2,28.5,1,Delivered
+ORD00021,2023-01-06 00:00:00,Thane,Mughlai,Uber Eats,Wallet,Sunny,1269.57,56,3,9.0,1,Delivered
+ORD00022,2023-01-06 06:00:00,Aurangabad,Indian,Uber Eats,Cash on Delivery,Windy,1198.19,35,2,0.6,0,Delayed
+ORD00023,2023-01-06 12:00:00,Pune,Chinese,Zomato,UPI,Sunny,627.78,36,4,13.0,1,Delayed
+ORD00024,2023-01-06 18:00:00,Solapur,Chinese,Swiggy,Cash on Delivery,Cloudy,872.79,52,3,1.0,1,Delivered
+ORD00025,2023-01-07 00:00:00,Nashik,Desserts,Swiggy,Debit Card,Cloudy,1226.65,22,3,28.6,1,Delayed
+ORD00026,2023-01-07 06:00:00,Thane,Continental,Zomato,Debit Card,Cloudy,164.48,76,2,6.3,1,Delivered
+ORD00027,2023-01-07 12:00:00,Thane,Chinese,Uber Eats,Cash on Delivery,Cloudy,1231.31,61,3,23.7,1,Delivered
+ORD00028,2023-01-07 18:00:00,Pune,Italian,Dunzo,Wallet,Sunny,349.04,31,5,23.2,0,Delivered
+ORD00029,2023-01-08 00:00:00,Solapur,South Indian,Zomato,Wallet,Cloudy,820.56,31,3,6.5,0,Delayed
+ORD00030,2023-01-08 06:00:00,Nashik,South Indian,Dunzo,Debit Card,Sunny,1231.59,27,4,18.6,1,Delivered
+ORD00031,2023-01-08 12:00:00,Aurangabad,Mughlai,Uber Eats,Credit Card,Windy,455.35,31,4,1.4,1,Delivered
+ORD00032,2023-01-08 18:00:00,Mumbai,Desserts,Swiggy,Wallet,Cloudy,444.13,52,5,14.5,0,Delivered
+ORD00033,2023-01-09 00:00:00,Nashik,Indian,Uber Eats,Cash on Delivery,Rainy,663.87,59,2,0.4,1,Delivered
+ORD00034,2023-01-09 06:00:00,Pune,Continental,Zomato,Wallet,Cloudy,1352.5,20,5,27.6,1,Delivered
+ORD00035,2023-01-09 12:00:00,Thane,Indian,Swiggy,Cash on Delivery,Cloudy,100.62,49,4,29.3,0,Delivered
+ORD00036,2023-01-09 18:00:00,Aurangabad,Chinese,Zomato,Debit Card,Sunny,1361.94,28,5,6.7,0,Delivered
+ORD00037,2023-01-10 00:00:00,Nashik,Desserts,Zomato,Wallet,Cloudy,315.33,86,5,6.2,1,Delivered
+ORD00038,2023-01-10 06:00:00,Mumbai,Mughlai,Uber Eats,Cash on Delivery,Rainy,1486.12,75,3,22.6,0,Delivered
+ORD00039,2023-01-10 12:00:00,Mumbai,Indian,Zomato,Debit Card,Sunny,1436.79,29,2,7.6,1,Delivered
+ORD00040,2023-01-10 18:00:00,Nagpur,Italian,Uber Eats,Credit Card,Sunny,792.55,68,3,26.9,1,Delivered
+ORD00041,2023-01-11 00:00:00,Nagpur,South Indian,Swiggy,Cash on Delivery,Windy,817.81,41,4,17.2,0,Delivered
+ORD00042,2023-01-11 06:00:00,Kolhapur,Chinese,Uber Eats,Credit Card,Windy,774.17,27,3,10.5,0,Pending
+ORD00043,2023-01-11 12:00:00,Pune,Mughlai,Swiggy,Credit Card,Cloudy,989.62,45,3,25.0,0,Delivered
+ORD00044,2023-01-11 18:00:00,Solapur,Indian,Uber Eats,UPI,Windy,227.01,49,4,14.8,0,Delivered
+ORD00045,2023-01-12 00:00:00,Nashik,Continental,Dunzo,Wallet,Windy,145.67,74,1,27.3,1,Delivered
+ORD00046,2023-01-12 06:00:00,Nashik,Italian,Dunzo,Cash on Delivery,Windy,180.78,20,2,27.8,0,Cancelled
+ORD00047,2023-01-12 12:00:00,Solapur,Italian,Zomato,Credit Card,Sunny,722.11,83,4,5.0,1,Pending
+ORD00048,2023-01-12 18:00:00,Kolhapur,Indian,Uber Eats,UPI,Sunny,485.77,72,2,0.1,0,Delivered
+ORD00049,2023-01-13 00:00:00,Thane,South Indian,Uber Eats,Debit Card,Sunny,970.86,63,4,29.5,0,Delivered
+ORD00050,2023-01-13 06:00:00,Thane,Indian,Swiggy,Cash on Delivery,Windy,1489.42,37,4,27.2,0,Delivered
+ORD00051,2023-01-13 12:00:00,Kolhapur,Chinese,Zomato,Credit Card,Sunny,640.85,48,4,1.7,0,Delivered
+ORD00052,2023-01-13 18:00:00,Thane,Indian,Uber Eats,Wallet,Windy,903.38,40,5,25.0,0,Delivered
+ORD00053,2023-01-14 00:00:00,Nagpur,Italian,Zomato,UPI,Sunny,681.85,61,4,13.7,0,Delivered
+ORD00054,2023-01-14 06:00:00,Nashik,Mughlai,Dunzo,Credit Card,Sunny,1286.18,19,4,7.8,1,Cancelled
+ORD00055,2023-01-14 12:00:00,Kolhapur,Indian,Uber Eats,Wallet,Rainy,1363.13,34,4,26.4,1,Delivered
+ORD00056,2023-01-14 18:00:00,Nashik,South Indian,Uber Eats,Credit Card,Cloudy,1328.3,20,5,5.9,0,Delivered
+ORD00057,2023-01-15 00:00:00,Solapur,Desserts,Zomato,Cash on Delivery,Windy,1464.12,84,5,28.4,0,Delivered
+ORD00058,2023-01-15 06:00:00,Mumbai,Mughlai,Uber Eats,Cash on Delivery,Rainy,138.53,73,5,6.2,0,Delivered
+ORD00059,2023-01-15 12:00:00,Nagpur,Continental,Zomato,Cash on Delivery,Sunny,1275.74,78,4,18.4,0,Delivered
+ORD00060,2023-01-15 18:00:00,Aurangabad,Fast Food,Uber Eats,UPI,Windy,1152.48,32,2,6.7,0,Delivered
+ORD00061,2023-01-16 00:00:00,Nagpur,Indian,Swiggy,Cash on Delivery,Sunny,420.17,18,3,16.4,0,Delivered
+ORD00062,2023-01-16 06:00:00,Kolhapur,South Indian,Zomato,Wallet,Cloudy,1438.85,31,1,20.5,0,Delivered
+ORD00063,2023-01-16 12:00:00,Aurangabad,Mughlai,Uber Eats,Credit Card,Rainy,307.45,28,5,5.7,0,Delivered
+ORD00064,2023-01-16 18:00:00,Mumbai,South Indian,Dunzo,Debit Card,Cloudy,1051.37,27,4,15.6,0,Delivered
+ORD00065,2023-01-17 00:00:00,Kolhapur,Continental,Uber Eats,Wallet,Rainy,414.85,21,5,14.1,0,Delivered
+ORD00066,2023-01-17 06:00:00,Pune,Italian,Dunzo,Wallet,Sunny,703.93,58,3,2.1,1,Delivered
+ORD00067,2023-01-17 12:00:00,Nashik,South Indian,Dunzo,Cash on Delivery,Cloudy,1106.82,29,5,24.5,0,Delivered
+ORD00068,2023-01-17 18:00:00,Mumbai,Mughlai,Swiggy,UPI,Cloudy,888.65,33,3,10.1,0,Delivered
+ORD00069,2023-01-18 00:00:00,Nashik,South Indian,Zomato,Credit Card,Sunny,698.5,77,1,17.2,1,Delivered
+ORD00070,2023-01-18 06:00:00,Thane,South Indian,Uber Eats,UPI,Cloudy,556.87,49,4,15.4,1,Delivered
+ORD00071,2023-01-18 12:00:00,Pune,South Indian,Swiggy,Credit Card,Windy,1275.52,49,4,15.4,1,Delivered
+ORD00072,2023-01-18 18:00:00,Pune,Chinese,Uber Eats,Credit Card,Rainy,301.34,33,4,3.2,1,Delivered
+ORD00073,2023-01-19 00:00:00,Mumbai,Chinese,Dunzo,UPI,Rainy,702.14,34,5,12.7,0,Delivered
+ORD00074,2023-01-19 06:00:00,Pune,Italian,Zomato,Wallet,Rainy,1365.26,49,2,13.6,1,Delayed
+ORD00075,2023-01-19 12:00:00,Aurangabad,Indian,Uber Eats,Credit Card,Windy,1284.19,46,4,22.0,1,Delivered
+ORD00076,2023-01-19 18:00:00,Pune,South Indian,Uber Eats,UPI,Rainy,661.32,62,4,25.2,0,Delivered
+ORD00077,2023-01-20 00:00:00,Nashik,Continental,Dunzo,Credit Card,Sunny,1168.35,58,3,16.3,1,Delivered
+ORD00078,2023-01-20 06:00:00,Nashik,Indian,Uber Eats,Debit Card,Cloudy,1252.43,38,5,2.6,1,Delivered
+ORD00079,2023-01-20 12:00:00,Kolhapur,Continental,Uber Eats,Wallet,Windy,1344.44,75,5,7.1,0,Cancelled
+ORD00080,2023-01-20 18:00:00,Nashik,Indian,Dunzo,Cash on Delivery,Rainy,862.31,31,5,4.9,0,Delivered
+ORD00081,2023-01-21 00:00:00,Kolhapur,Italian,Swiggy,Credit Card,Sunny,386.25,85,5,3.7,0,Delayed
+ORD00082,2023-01-21 06:00:00,Nashik,South Indian,Dunzo,Debit Card,Cloudy,457.43,64,5,11.0,0,Delivered
+ORD00083,2023-01-21 12:00:00,Aurangabad,South Indian,Swiggy,Cash on Delivery,Cloudy,513.97,79,3,6.9,0,Delivered
+ORD00084,2023-01-21 18:00:00,Solapur,Fast Food,Zomato,Cash on Delivery,Windy,931.32,46,5,6.5,1,Pending
+ORD00085,2023-01-22 00:00:00,Kolhapur,Continental,Swiggy,Credit Card,Windy,145.93,50,3,1.6,1,Delivered
+ORD00086,2023-01-22 06:00:00,Nagpur,Indian,Swiggy,UPI,Windy,990.46,27,3,0.5,0,Delivered
+ORD00087,2023-01-22 12:00:00,Thane,Indian,Zomato,Credit Card,Sunny,610.1,84,2,3.1,1,Delivered
+ORD00088,2023-01-22 18:00:00,Mumbai,Desserts,Swiggy,Debit Card,Sunny,513.34,72,5,5.2,0,Delivered
+ORD00089,2023-01-23 00:00:00,Nashik,Desserts,Dunzo,Cash on Delivery,Windy,1331.3,28,5,12.9,0,Delivered
+ORD00090,2023-01-23 06:00:00,Pune,Chinese,Swiggy,Credit Card,Rainy,744.0,51,3,15.3,1,Delivered
+ORD00091,2023-01-23 12:00:00,Solapur,Fast Food,Zomato,UPI,Cloudy,233.07,82,5,4.2,1,Delivered
+ORD00092,2023-01-23 18:00:00,Nashik,Mughlai,Dunzo,Credit Card,Cloudy,1257.45,54,5,12.7,1,Cancelled
+ORD00093,2023-01-24 00:00:00,Pune,Desserts,Zomato,Wallet,Sunny,166.7,73,2,10.3,1,Delayed
+ORD00094,2023-01-24 06:00:00,Thane,Mughlai,Zomato,UPI,Cloudy,1117.45,30,3,5.5,1,Delivered
+ORD00095,2023-01-24 12:00:00,Thane,Chinese,Uber Eats,Debit Card,Rainy,1183.47,76,5,0.2,1,Delivered
+ORD00096,2023-01-24 18:00:00,Thane,Chinese,Uber Eats,Cash on Delivery,Cloudy,593.64,18,3,14.0,0,Delivered
+ORD00097,2023-01-25 00:00:00,Pune,Chinese,Zomato,Credit Card,Sunny,1254.7,59,4,20.6,1,Delivered
+ORD00098,2023-01-25 06:00:00,Nashik,Continental,Zomato,UPI,Sunny,821.92,42,2,6.8,1,Delayed
+ORD00099,2023-01-25 12:00:00,Thane,Continental,Zomato,Wallet,Rainy,748.61,80,4,4.0,1,Delivered
+ORD00100,2023-01-25 18:00:00,Aurangabad,Italian,Uber Eats,UPI,Rainy,163.56,45,5,26.6,0,Delivered
+ORD00101,2023-01-26 00:00:00,Kolhapur,Italian,Uber Eats,Wallet,Cloudy,506.04,17,4,8.3,1,Cancelled
+ORD00102,2023-01-26 06:00:00,Pune,Chinese,Swiggy,Debit Card,Cloudy,1403.41,22,5,6.7,1,Pending
+ORD00103,2023-01-26 12:00:00,Pune,Fast Food,Swiggy,Cash on Delivery,Sunny,648.55,38,5,25.7,0,Delivered
+ORD00104,2023-01-26 18:00:00,Nashik,Indian,Zomato,Debit Card,Rainy,865.38,29,5,24.5,1,Delivered
+ORD00105,2023-01-27 00:00:00,Pune,Continental,Dunzo,Credit Card,Rainy,844.83,57,4,13.5,0,Delivered
+ORD00106,2023-01-27 06:00:00,Pune,Fast Food,Dunzo,UPI,Rainy,926.6,45,1,14.7,0,Delayed
+ORD00107,2023-01-27 12:00:00,Thane,South Indian,Uber Eats,Wallet,Cloudy,185.86,87,4,6.5,1,Delivered
+ORD00108,2023-01-27 18:00:00,Nashik,Continental,Uber Eats,Wallet,Rainy,607.05,59,1,2.3,0,Delivered
+ORD00109,2023-01-28 00:00:00,Thane,Continental,Uber Eats,UPI,Sunny,1112.38,80,5,17.2,0,Delivered
+ORD00110,2023-01-28 06:00:00,Kolhapur,Italian,Zomato,UPI,Sunny,380.78,22,3,3.0,1,Delivered
+ORD00111,2023-01-28 12:00:00,Solapur,Indian,Dunzo,Credit Card,Cloudy,385.01,85,4,13.5,1,Delivered
+ORD00112,2023-01-28 18:00:00,Kolhapur,Indian,Swiggy,Debit Card,Windy,114.13,71,3,28.2,0,Delayed
+ORD00113,2023-01-29 00:00:00,Solapur,Desserts,Zomato,Wallet,Cloudy,712.47,44,5,28.6,1,Pending
+ORD00114,2023-01-29 06:00:00,Thane,Mughlai,Swiggy,Credit Card,Windy,1335.83,88,5,7.2,1,Delayed
+ORD00115,2023-01-29 12:00:00,Kolhapur,Mughlai,Swiggy,Debit Card,Rainy,172.66,32,4,18.7,1,Delivered
+ORD00116,2023-01-29 18:00:00,Nashik,Mughlai,Zomato,Credit Card,Cloudy,367.57,83,5,14.2,1,Cancelled
+ORD00117,2023-01-30 00:00:00,Mumbai,Mughlai,Swiggy,Wallet,Sunny,534.12,53,3,26.3,1,Cancelled
+ORD00118,2023-01-30 06:00:00,Thane,South Indian,Dunzo,UPI,Rainy,1124.41,74,4,8.1,0,Delivered
+ORD00119,2023-01-30 12:00:00,Solapur,South Indian,Swiggy,UPI,Sunny,996.89,57,5,0.1,0,Delivered
+ORD00120,2023-01-30 18:00:00,Aurangabad,Continental,Dunzo,Debit Card,Rainy,682.32,59,3,4.9,1,Delivered
+ORD00121,2023-01-31 00:00:00,Solapur,Chinese,Dunzo,Cash on Delivery,Cloudy,1162.7,37,5,10.5,1,Pending
+ORD00122,2023-01-31 06:00:00,Aurangabad,Italian,Dunzo,Debit Card,Windy,953.48,83,2,9.5,0,Delivered
+ORD00123,2023-01-31 12:00:00,Pune,Italian,Uber Eats,Cash on Delivery,Rainy,1354.46,20,1,23.7,1,Delayed
+ORD00124,2023-01-31 18:00:00,Kolhapur,Mughlai,Swiggy,Credit Card,Windy,1245.24,70,5,20.4,1,Delivered
+ORD00125,2023-02-01 00:00:00,Aurangabad,Continental,Zomato,Credit Card,Rainy,453.94,18,2,9.0,0,Delivered
+ORD00126,2023-02-01 06:00:00,Solapur,Desserts,Zomato,Wallet,Sunny,480.01,37,5,13.7,0,Delivered
+ORD00127,2023-02-01 12:00:00,Pune,Fast Food,Swiggy,Cash on Delivery,Sunny,275.5,20,5,2.9,0,Delivered
+ORD00128,2023-02-01 18:00:00,Mumbai,Chinese,Uber Eats,Wallet,Rainy,571.75,46,2,26.9,1,Delivered
+ORD00129,2023-02-02 00:00:00,Nashik,Continental,Uber Eats,UPI,Windy,1499.36,32,4,28.1,0,Delayed
+ORD00130,2023-02-02 06:00:00,Nashik,Chinese,Dunzo,Cash on Delivery,Cloudy,668.05,29,3,29.4,0,Delivered
+ORD00131,2023-02-02 12:00:00,Nashik,Chinese,Swiggy,Debit Card,Cloudy,408.68,54,4,26.1,1,Delivered
+ORD00132,2023-02-02 18:00:00,Aurangabad,Chinese,Swiggy,UPI,Sunny,1167.48,87,2,5.2,1,Delivered
+ORD00133,2023-02-03 00:00:00,Mumbai,Continental,Zomato,UPI,Cloudy,859.46,88,3,1.4,0,Delivered
+ORD00134,2023-02-03 06:00:00,Aurangabad,Mughlai,Swiggy,Debit Card,Sunny,309.44,20,4,17.4,0,Delivered
+ORD00135,2023-02-03 12:00:00,Kolhapur,Italian,Uber Eats,UPI,Cloudy,632.97,77,4,27.4,1,Delivered
+ORD00136,2023-02-03 18:00:00,Aurangabad,Italian,Swiggy,Cash on Delivery,Rainy,680.26,81,5,5.3,1,Pending
+ORD00137,2023-02-04 00:00:00,Mumbai,Mughlai,Zomato,Wallet,Sunny,1155.36,25,5,0.2,1,Delivered
+ORD00138,2023-02-04 06:00:00,Mumbai,Chinese,Dunzo,UPI,Sunny,128.94,57,5,24.2,1,Delivered
+ORD00139,2023-02-04 12:00:00,Kolhapur,Fast Food,Zomato,Cash on Delivery,Rainy,476.63,31,4,2.3,0,Delivered
+ORD00140,2023-02-04 18:00:00,Mumbai,Indian,Zomato,Credit Card,Sunny,824.63,18,5,12.4,0,Delivered
+ORD00141,2023-02-05 00:00:00,Solapur,Continental,Dunzo,Cash on Delivery,Cloudy,476.39,77,3,20.4,0,Delayed
+ORD00142,2023-02-05 06:00:00,Mumbai,Indian,Zomato,Wallet,Cloudy,979.81,82,5,7.1,0,Delivered
+ORD00143,2023-02-05 12:00:00,Nashik,Desserts,Zomato,Cash on Delivery,Sunny,774.61,55,5,2.5,1,Delayed
+ORD00144,2023-02-05 18:00:00,Solapur,Mughlai,Swiggy,Debit Card,Cloudy,606.39,19,3,23.1,0,Delivered
+ORD00145,2023-02-06 00:00:00,Solapur,Fast Food,Swiggy,Wallet,Windy,1428.89,46,4,18.9,0,Delivered
+ORD00146,2023-02-06 06:00:00,Kolhapur,Continental,Dunzo,Credit Card,Sunny,985.02,84,5,29.7,1,Pending
+ORD00147,2023-02-06 12:00:00,Nagpur,Mughlai,Swiggy,Debit Card,Rainy,281.92,49,5,10.3,0,Delivered
+ORD00148,2023-02-06 18:00:00,Nagpur,Chinese,Swiggy,Cash on Delivery,Windy,884.13,36,5,1.9,0,Delivered
+ORD00149,2023-02-07 00:00:00,Mumbai,Italian,Zomato,Wallet,Sunny,1193.02,79,3,22.0,0,Delivered
+ORD00150,2023-02-07 06:00:00,Solapur,Indian,Uber Eats,Credit Card,Rainy,1091.89,36,3,15.7,1,Cancelled
+ORD00151,2023-02-07 12:00:00,Nagpur,South Indian,Swiggy,Debit Card,Cloudy,340.92,25,1,6.4,1,Delivered
+ORD00152,2023-02-07 18:00:00,Nagpur,South Indian,Uber Eats,Credit Card,Rainy,1461.39,17,5,23.5,0,Delivered
+ORD00153,2023-02-08 00:00:00,Mumbai,Fast Food,Swiggy,Cash on Delivery,Windy,728.34,23,1,6.1,1,Delivered
+ORD00154,2023-02-08 06:00:00,Nagpur,Chinese,Swiggy,Credit Card,Cloudy,322.64,74,5,7.8,1,Delivered
+ORD00155,2023-02-08 12:00:00,Aurangabad,Desserts,Dunzo,UPI,Sunny,352.27,28,2,2.8,1,Delayed
+ORD00156,2023-02-08 18:00:00,Pune,Indian,Dunzo,Debit Card,Cloudy,237.53,32,3,12.0,1,Delivered
+ORD00157,2023-02-09 00:00:00,Kolhapur,Chinese,Dunzo,Credit Card,Sunny,1224.93,87,4,12.6,1,Delivered
+ORD00158,2023-02-09 06:00:00,Pune,Indian,Uber Eats,Cash on Delivery,Sunny,270.84,37,5,15.4,1,Cancelled
+ORD00159,2023-02-09 12:00:00,Mumbai,Fast Food,Zomato,Cash on Delivery,Rainy,275.18,88,2,21.3,0,Delivered
+ORD00160,2023-02-09 18:00:00,Nashik,Fast Food,Swiggy,Credit Card,Rainy,1290.66,61,4,27.2,0,Delivered
+ORD00161,2023-02-10 00:00:00,Kolhapur,Desserts,Swiggy,Cash on Delivery,Rainy,582.45,83,4,4.1,0,Delivered
+ORD00162,2023-02-10 06:00:00,Mumbai,South Indian,Swiggy,Wallet,Windy,143.2,61,3,1.6,1,Delivered
+ORD00163,2023-02-10 12:00:00,Solapur,Chinese,Uber Eats,Wallet,Windy,172.65,44,2,0.6,1,Delivered
+ORD00164,2023-02-10 18:00:00,Nashik,Continental,Dunzo,Wallet,Rainy,299.04,39,5,4.3,1,Delivered
+ORD00165,2023-02-11 00:00:00,Pune,South Indian,Zomato,UPI,Windy,398.75,42,4,19.7,0,Delivered
+ORD00166,2023-02-11 06:00:00,Mumbai,Chinese,Uber Eats,Credit Card,Cloudy,1031.2,39,1,21.8,1,Delivered
+ORD00167,2023-02-11 12:00:00,Solapur,South Indian,Dunzo,UPI,Cloudy,320.26,88,5,23.6,1,Delivered
+ORD00168,2023-02-11 18:00:00,Kolhapur,Continental,Uber Eats,Cash on Delivery,Windy,266.42,72,5,7.3,1,Delivered
+ORD00169,2023-02-12 00:00:00,Kolhapur,Italian,Zomato,UPI,Windy,1170.61,55,4,9.2,1,Delivered
+ORD00170,2023-02-12 06:00:00,Thane,Italian,Dunzo,Cash on Delivery,Cloudy,1039.48,39,4,14.5,1,Delayed
+ORD00171,2023-02-12 12:00:00,Solapur,Desserts,Uber Eats,Cash on Delivery,Sunny,709.45,62,5,1.9,1,Delivered
+ORD00172,2023-02-12 18:00:00,Aurangabad,Italian,Zomato,Debit Card,Cloudy,869.03,24,5,18.3,1,Delivered
+ORD00173,2023-02-13 00:00:00,Nagpur,Italian,Swiggy,Wallet,Cloudy,536.78,89,5,29.5,1,Delivered
+ORD00174,2023-02-13 06:00:00,Nashik,Mughlai,Zomato,Cash on Delivery,Windy,775.5,25,4,10.8,0,Pending
+ORD00175,2023-02-13 12:00:00,Solapur,Indian,Swiggy,Debit Card,Cloudy,809.34,35,4,22.6,0,Delayed
+ORD00176,2023-02-13 18:00:00,Thane,Mughlai,Uber Eats,Wallet,Windy,642.13,59,5,15.0,1,Delivered
+ORD00177,2023-02-14 00:00:00,Nagpur,Mughlai,Dunzo,Cash on Delivery,Windy,1369.2,21,3,3.8,0,Delivered
+ORD00178,2023-02-14 06:00:00,Nagpur,Desserts,Dunzo,Cash on Delivery,Rainy,122.49,78,4,17.5,1,Delivered
+ORD00179,2023-02-14 12:00:00,Mumbai,Mughlai,Uber Eats,UPI,Cloudy,1195.04,78,5,9.0,0,Delivered
+ORD00180,2023-02-14 18:00:00,Nagpur,Italian,Dunzo,UPI,Sunny,274.14,16,4,1.0,1,Delivered
+ORD00181,2023-02-15 00:00:00,Aurangabad,Continental,Dunzo,Wallet,Rainy,1216.57,56,4,19.0,0,Cancelled
+ORD00182,2023-02-15 06:00:00,Kolhapur,Desserts,Swiggy,Cash on Delivery,Windy,962.28,68,4,25.8,0,Delivered
+ORD00183,2023-02-15 12:00:00,Thane,Desserts,Uber Eats,Credit Card,Windy,1280.59,89,2,10.3,1,Delivered
+ORD00184,2023-02-15 18:00:00,Nagpur,Fast Food,Zomato,UPI,Sunny,236.52,30,4,11.7,0,Delivered
+ORD00185,2023-02-16 00:00:00,Mumbai,Desserts,Swiggy,Wallet,Windy,882.57,32,5,26.7,0,Delivered
+ORD00186,2023-02-16 06:00:00,Aurangabad,Fast Food,Uber Eats,Cash on Delivery,Cloudy,801.52,73,3,24.4,0,Delayed
+ORD00187,2023-02-16 12:00:00,Pune,Desserts,Swiggy,Cash on Delivery,Rainy,1088.67,30,3,21.4,1,Cancelled
+ORD00188,2023-02-16 18:00:00,Kolhapur,Indian,Zomato,Credit Card,Windy,848.01,20,5,7.5,0,Delivered
+ORD00189,2023-02-17 00:00:00,Kolhapur,Italian,Zomato,Wallet,Windy,857.03,71,3,27.3,1,Delivered
+ORD00190,2023-02-17 06:00:00,Thane,Desserts,Uber Eats,Cash on Delivery,Sunny,701.43,61,3,4.6,1,Delivered
+ORD00191,2023-02-17 12:00:00,Kolhapur,Italian,Zomato,UPI,Cloudy,532.37,62,5,18.8,1,Delivered
+ORD00192,2023-02-17 18:00:00,Nagpur,Italian,Swiggy,Credit Card,Windy,775.17,56,5,0.9,1,Delivered
+ORD00193,2023-02-18 00:00:00,Mumbai,South Indian,Zomato,Wallet,Sunny,265.89,74,4,19.3,1,Delivered
+ORD00194,2023-02-18 06:00:00,Kolhapur,Desserts,Swiggy,Credit Card,Windy,1446.12,18,5,8.3,0,Cancelled
+ORD00195,2023-02-18 12:00:00,Kolhapur,Chinese,Swiggy,UPI,Sunny,1100.18,16,2,13.5,1,Delivered
+ORD00196,2023-02-18 18:00:00,Pune,South Indian,Zomato,Wallet,Sunny,1433.45,73,5,10.4,0,Pending
+ORD00197,2023-02-19 00:00:00,Pune,Chinese,Uber Eats,Credit Card,Cloudy,417.42,41,4,5.2,1,Delivered
+ORD00198,2023-02-19 06:00:00,Nashik,Italian,Dunzo,Debit Card,Windy,1331.08,41,5,18.7,0,Delayed
+ORD00199,2023-02-19 12:00:00,Aurangabad,Italian,Zomato,UPI,Cloudy,1232.31,86,4,26.5,1,Delivered
+ORD00200,2023-02-19 18:00:00,Nagpur,South Indian,Swiggy,UPI,Sunny,1048.01,21,4,28.8,0,Delivered
+ORD00201,2023-02-20 00:00:00,Kolhapur,South Indian,Swiggy,UPI,Rainy,975.04,77,4,5.8,0,Delivered
+ORD00202,2023-02-20 06:00:00,Solapur,Chinese,Zomato,Debit Card,Windy,543.17,60,4,21.5,1,Cancelled
+ORD00203,2023-02-20 12:00:00,Kolhapur,Fast Food,Uber Eats,Debit Card,Rainy,1242.98,77,5,19.9,1,Delivered
+ORD00204,2023-02-20 18:00:00,Mumbai,Chinese,Uber Eats,Cash on Delivery,Windy,802.12,26,4,10.3,0,Delivered
+ORD00205,2023-02-21 00:00:00,Nashik,South Indian,Swiggy,Credit Card,Cloudy,199.25,27,4,0.6,1,Delivered
+ORD00206,2023-02-21 06:00:00,Aurangabad,Continental,Swiggy,Cash on Delivery,Cloudy,538.01,57,4,20.7,1,Delivered
+ORD00207,2023-02-21 12:00:00,Solapur,South Indian,Uber Eats,Credit Card,Cloudy,1409.42,31,4,28.4,1,Delivered
+ORD00208,2023-02-21 18:00:00,Nashik,Continental,Dunzo,Debit Card,Cloudy,1290.95,77,5,19.0,1,Pending
+ORD00209,2023-02-22 00:00:00,Thane,Indian,Zomato,Debit Card,Cloudy,1474.67,50,5,13.1,0,Delivered
+ORD00210,2023-02-22 06:00:00,Aurangabad,South Indian,Swiggy,Cash on Delivery,Rainy,979.19,22,4,15.8,0,Delivered
+ORD00211,2023-02-22 12:00:00,Kolhapur,Indian,Swiggy,Wallet,Cloudy,446.51,83,5,6.0,1,Delivered
+ORD00212,2023-02-22 18:00:00,Kolhapur,Fast Food,Uber Eats,Cash on Delivery,Sunny,327.94,50,5,22.5,1,Delivered
+ORD00213,2023-02-23 00:00:00,Aurangabad,Chinese,Zomato,Credit Card,Sunny,361.68,42,4,22.4,0,Delivered
+ORD00214,2023-02-23 06:00:00,Kolhapur,Continental,Uber Eats,Cash on Delivery,Rainy,127.71,61,4,4.4,0,Delivered
+ORD00215,2023-02-23 12:00:00,Nagpur,Chinese,Zomato,UPI,Windy,646.95,44,5,26.3,1,Delivered
+ORD00216,2023-02-23 18:00:00,Aurangabad,Indian,Zomato,Credit Card,Sunny,368.0,37,4,8.1,0,Delivered
+ORD00217,2023-02-24 00:00:00,Nashik,Continental,Zomato,Credit Card,Windy,676.32,30,5,29.5,0,Delayed
+ORD00218,2023-02-24 06:00:00,Aurangabad,Chinese,Swiggy,Wallet,Rainy,1408.99,28,4,11.5,0,Delivered
+ORD00219,2023-02-24 12:00:00,Solapur,South Indian,Dunzo,Debit Card,Windy,702.76,88,4,5.3,0,Delivered
+ORD00220,2023-02-24 18:00:00,Kolhapur,Italian,Uber Eats,Credit Card,Windy,1329.18,85,3,10.6,0,Cancelled
+ORD00221,2023-02-25 00:00:00,Nagpur,Indian,Dunzo,Debit Card,Windy,947.71,66,4,13.2,1,Delivered
+ORD00222,2023-02-25 06:00:00,Nagpur,Chinese,Uber Eats,Cash on Delivery,Windy,445.98,51,5,2.1,0,Delivered
+ORD00223,2023-02-25 12:00:00,Thane,Indian,Zomato,UPI,Rainy,598.2,43,4,17.3,0,Delivered
+ORD00224,2023-02-25 18:00:00,Nashik,Mughlai,Swiggy,Wallet,Sunny,217.49,81,4,17.9,0,Pending
+ORD00225,2023-02-26 00:00:00,Pune,Indian,Dunzo,Debit Card,Cloudy,566.85,29,5,22.2,0,Delivered
+ORD00226,2023-02-26 06:00:00,Pune,Continental,Swiggy,Credit Card,Windy,1048.56,61,4,0.9,0,Delivered
+ORD00227,2023-02-26 12:00:00,Aurangabad,Mughlai,Uber Eats,Debit Card,Sunny,200.96,60,4,16.2,0,Delivered
+ORD00228,2023-02-26 18:00:00,Thane,Desserts,Swiggy,Credit Card,Sunny,387.56,66,5,1.6,1,Delivered
+ORD00229,2023-02-27 00:00:00,Mumbai,Continental,Swiggy,Debit Card,Rainy,634.02,33,5,21.0,0,Delivered
+ORD00230,2023-02-27 06:00:00,Aurangabad,Italian,Dunzo,Credit Card,Sunny,1474.87,35,3,1.7,0,Delivered
+ORD00231,2023-02-27 12:00:00,Thane,Mughlai,Zomato,Cash on Delivery,Rainy,1198.81,78,4,27.4,0,Delivered
+ORD00232,2023-02-27 18:00:00,Nashik,Desserts,Swiggy,Credit Card,Windy,1126.88,51,4,21.1,1,Delivered
+ORD00233,2023-02-28 00:00:00,Nashik,South Indian,Zomato,Credit Card,Windy,262.67,41,4,15.2,1,Delivered
+ORD00234,2023-02-28 06:00:00,Nashik,Indian,Uber Eats,UPI,Cloudy,1193.39,69,4,13.2,0,Delivered
+ORD00235,2023-02-28 12:00:00,Nashik,Chinese,Swiggy,Credit Card,Cloudy,1199.38,43,4,3.9,1,Delivered
+ORD00236,2023-02-28 18:00:00,Nashik,Fast Food,Dunzo,UPI,Cloudy,941.54,34,3,8.7,0,Delivered
+ORD00237,2023-03-01 00:00:00,Thane,Indian,Uber Eats,Wallet,Sunny,1486.51,39,4,26.1,1,Delayed
+ORD00238,2023-03-01 06:00:00,Thane,Desserts,Uber Eats,UPI,Windy,555.36,84,2,27.1,0,Delivered
+ORD00239,2023-03-01 12:00:00,Nagpur,Indian,Dunzo,Cash on Delivery,Rainy,1417.78,77,4,0.0,1,Delivered
+ORD00240,2023-03-01 18:00:00,Solapur,Italian,Swiggy,UPI,Cloudy,1380.62,50,5,17.8,1,Cancelled
+ORD00241,2023-03-02 00:00:00,Pune,South Indian,Swiggy,Wallet,Rainy,116.07,16,5,21.6,0,Delivered
+ORD00242,2023-03-02 06:00:00,Kolhapur,Fast Food,Uber Eats,Cash on Delivery,Rainy,730.16,36,4,18.6,1,Delivered
+ORD00243,2023-03-02 12:00:00,Nashik,Mughlai,Swiggy,Debit Card,Cloudy,1467.95,30,2,2.5,1,Delivered
+ORD00244,2023-03-02 18:00:00,Mumbai,Mughlai,Zomato,Debit Card,Windy,244.37,32,3,6.5,0,Delivered
+ORD00245,2023-03-03 00:00:00,Kolhapur,Mughlai,Dunzo,UPI,Cloudy,866.9,83,4,7.5,0,Pending
+ORD00246,2023-03-03 06:00:00,Thane,Desserts,Zomato,UPI,Rainy,1470.54,68,3,25.0,0,Delayed
+ORD00247,2023-03-03 12:00:00,Mumbai,Continental,Swiggy,Wallet,Cloudy,877.69,44,4,13.9,1,Delivered
+ORD00248,2023-03-03 18:00:00,Mumbai,Continental,Uber Eats,Wallet,Rainy,365.74,59,3,14.6,1,Delivered
+ORD00249,2023-03-04 00:00:00,Mumbai,Chinese,Dunzo,Credit Card,Rainy,915.06,33,5,28.0,0,Delivered
+ORD00250,2023-03-04 06:00:00,Nagpur,Fast Food,Swiggy,Wallet,Cloudy,386.22,48,4,19.1,1,Delivered
+ORD00251,2023-03-04 12:00:00,Thane,Mughlai,Swiggy,Credit Card,Sunny,827.59,27,3,27.0,1,Cancelled
+ORD00252,2023-03-04 18:00:00,Mumbai,Continental,Uber Eats,Cash on Delivery,Cloudy,203.66,57,5,13.7,1,Cancelled
+ORD00253,2023-03-05 00:00:00,Nashik,Desserts,Uber Eats,UPI,Sunny,947.68,76,3,4.5,1,Delivered
+ORD00254,2023-03-05 06:00:00,Aurangabad,Chinese,Zomato,Cash on Delivery,Rainy,823.51,36,2,27.9,1,Delivered
+ORD00255,2023-03-05 12:00:00,Mumbai,South Indian,Dunzo,Wallet,Rainy,1136.23,66,4,13.8,0,Delivered
+ORD00256,2023-03-05 18:00:00,Nagpur,Chinese,Dunzo,Cash on Delivery,Sunny,982.98,66,4,5.4,0,Delivered
+ORD00257,2023-03-06 00:00:00,Kolhapur,Continental,Uber Eats,Cash on Delivery,Rainy,869.45,50,5,9.1,1,Cancelled
+ORD00258,2023-03-06 06:00:00,Thane,Italian,Zomato,Cash on Delivery,Sunny,1065.69,87,3,1.5,0,Delivered
+ORD00259,2023-03-06 12:00:00,Solapur,Desserts,Dunzo,Wallet,Sunny,301.52,33,4,14.0,1,Cancelled
+ORD00260,2023-03-06 18:00:00,Nagpur,Italian,Uber Eats,Cash on Delivery,Rainy,933.5,52,3,25.6,0,Delivered
+ORD00261,2023-03-07 00:00:00,Mumbai,Mughlai,Swiggy,Credit Card,Windy,340.95,84,2,28.0,0,Delivered
+ORD00262,2023-03-07 06:00:00,Thane,Italian,Dunzo,Wallet,Sunny,1395.73,71,5,28.0,1,Delivered
+ORD00263,2023-03-07 12:00:00,Aurangabad,Mughlai,Zomato,Cash on Delivery,Cloudy,195.67,34,5,3.8,1,Delivered
+ORD00264,2023-03-07 18:00:00,Mumbai,Mughlai,Zomato,Wallet,Cloudy,702.52,23,3,11.5,0,Delivered
+ORD00265,2023-03-08 00:00:00,Nagpur,Continental,Zomato,Debit Card,Rainy,1074.12,46,4,0.8,1,Cancelled
+ORD00266,2023-03-08 06:00:00,Pune,Italian,Swiggy,Credit Card,Windy,741.23,18,3,25.7,1,Delivered
+ORD00267,2023-03-08 12:00:00,Nashik,Mughlai,Dunzo,Cash on Delivery,Rainy,228.93,64,5,10.8,1,Delivered
+ORD00268,2023-03-08 18:00:00,Solapur,Fast Food,Dunzo,Debit Card,Windy,874.73,19,2,18.9,0,Delivered
+ORD00269,2023-03-09 00:00:00,Kolhapur,South Indian,Swiggy,Debit Card,Sunny,998.28,34,1,21.4,1,Delivered
+ORD00270,2023-03-09 06:00:00,Nagpur,Chinese,Dunzo,Wallet,Sunny,1085.31,89,4,12.9,1,Delivered
+ORD00271,2023-03-09 12:00:00,Thane,Chinese,Swiggy,Debit Card,Sunny,622.56,51,4,9.2,0,Delayed
+ORD00272,2023-03-09 18:00:00,Solapur,Continental,Swiggy,Credit Card,Sunny,889.12,36,4,28.9,1,Delivered
+ORD00273,2023-03-10 00:00:00,Solapur,Italian,Swiggy,Credit Card,Cloudy,730.96,72,2,28.9,1,Delivered
+ORD00274,2023-03-10 06:00:00,Solapur,Italian,Zomato,UPI,Cloudy,1040.88,82,3,8.7,1,Delivered
+ORD00275,2023-03-10 12:00:00,Mumbai,Mughlai,Dunzo,Credit Card,Rainy,916.98,58,4,14.4,1,Delivered
+ORD00276,2023-03-10 18:00:00,Nashik,Desserts,Swiggy,Debit Card,Windy,836.06,48,3,29.2,0,Delivered
+ORD00277,2023-03-11 00:00:00,Mumbai,Indian,Dunzo,Credit Card,Sunny,449.33,56,5,0.1,0,Delivered
+ORD00278,2023-03-11 06:00:00,Thane,Mughlai,Zomato,Wallet,Sunny,102.83,23,2,12.4,1,Delivered
+ORD00279,2023-03-11 12:00:00,Mumbai,South Indian,Swiggy,UPI,Windy,343.71,21,4,3.0,1,Delivered
+ORD00280,2023-03-11 18:00:00,Pune,Fast Food,Uber Eats,Debit Card,Windy,263.89,82,4,15.3,1,Delivered
+ORD00281,2023-03-12 00:00:00,Nashik,Chinese,Zomato,UPI,Rainy,728.72,33,3,0.7,1,Delivered
+ORD00282,2023-03-12 06:00:00,Nashik,Mughlai,Uber Eats,Debit Card,Windy,957.16,45,4,12.2,0,Delayed
+ORD00283,2023-03-12 12:00:00,Thane,Indian,Dunzo,Wallet,Sunny,398.32,49,5,6.6,0,Delivered
+ORD00284,2023-03-12 18:00:00,Kolhapur,Indian,Dunzo,UPI,Sunny,1414.68,71,3,16.0,0,Delivered
+ORD00285,2023-03-13 00:00:00,Pune,Mughlai,Zomato,Cash on Delivery,Sunny,109.35,75,5,29.9,0,Delivered
+ORD00286,2023-03-13 06:00:00,Nagpur,Continental,Dunzo,Debit Card,Sunny,1181.22,45,4,24.0,1,Delivered
+ORD00287,2023-03-13 12:00:00,Mumbai,Chinese,Uber Eats,Cash on Delivery,Sunny,975.29,67,3,25.4,0,Delayed
+ORD00288,2023-03-13 18:00:00,Aurangabad,Continental,Swiggy,UPI,Rainy,622.98,46,4,19.1,1,Pending
+ORD00289,2023-03-14 00:00:00,Mumbai,Fast Food,Swiggy,Cash on Delivery,Sunny,170.68,80,3,1.2,0,Delivered
+ORD00290,2023-03-14 06:00:00,Solapur,Indian,Swiggy,Cash on Delivery,Rainy,978.48,73,5,6.2,1,Delivered
+ORD00291,2023-03-14 12:00:00,Mumbai,Indian,Zomato,UPI,Sunny,639.86,24,5,27.8,1,Delivered
+ORD00292,2023-03-14 18:00:00,Nagpur,South Indian,Dunzo,Wallet,Cloudy,1410.77,16,5,11.0,0,Delivered
+ORD00293,2023-03-15 00:00:00,Mumbai,Fast Food,Uber Eats,Cash on Delivery,Cloudy,858.79,80,5,3.1,0,Delivered
+ORD00294,2023-03-15 06:00:00,Pune,Indian,Dunzo,Cash on Delivery,Cloudy,1415.51,74,5,21.1,0,Delayed
+ORD00295,2023-03-15 12:00:00,Pune,Fast Food,Dunzo,Wallet,Cloudy,408.68,31,4,9.0,1,Delayed
+ORD00296,2023-03-15 18:00:00,Nashik,Chinese,Dunzo,Cash on Delivery,Rainy,1116.02,30,3,8.1,0,Delayed
+ORD00297,2023-03-16 00:00:00,Thane,Italian,Swiggy,Cash on Delivery,Rainy,964.15,30,4,29.9,1,Cancelled
+ORD00298,2023-03-16 06:00:00,Kolhapur,Indian,Uber Eats,Cash on Delivery,Windy,1135.17,60,1,25.7,1,Delivered
+ORD00299,2023-03-16 12:00:00,Aurangabad,South Indian,Uber Eats,Credit Card,Sunny,400.54,53,5,12.2,1,Delivered
+ORD00300,2023-03-16 18:00:00,Solapur,Chinese,Dunzo,Wallet,Cloudy,1030.99,45,4,29.4,0,Delivered
+ORD00301,2023-03-17 00:00:00,Mumbai,Mughlai,Swiggy,Cash on Delivery,Rainy,797.26,15,1,19.5,1,Delivered
+ORD00302,2023-03-17 06:00:00,Mumbai,Fast Food,Swiggy,Wallet,Sunny,1139.95,25,2,22.3,0,Delivered
+ORD00303,2023-03-17 12:00:00,Nagpur,Mughlai,Uber Eats,Debit Card,Sunny,557.86,18,4,0.9,0,Cancelled
+ORD00304,2023-03-17 18:00:00,Thane,Continental,Swiggy,Debit Card,Rainy,1346.08,85,4,3.6,1,Cancelled
+ORD00305,2023-03-18 00:00:00,Pune,Chinese,Swiggy,Cash on Delivery,Cloudy,218.02,40,4,19.0,1,Delayed
+ORD00306,2023-03-18 06:00:00,Aurangabad,Mughlai,Swiggy,Wallet,Windy,1230.07,64,4,27.0,0,Pending
+ORD00307,2023-03-18 12:00:00,Nashik,Desserts,Zomato,Wallet,Sunny,1305.85,26,4,18.7,0,Delayed
+ORD00308,2023-03-18 18:00:00,Pune,Desserts,Dunzo,Wallet,Windy,1244.15,89,4,4.0,0,Delivered
+ORD00309,2023-03-19 00:00:00,Solapur,Indian,Uber Eats,Credit Card,Cloudy,817.82,79,3,3.5,1,Cancelled
+ORD00310,2023-03-19 06:00:00,Thane,Fast Food,Uber Eats,Debit Card,Cloudy,713.74,61,2,25.3,0,Delivered
+ORD00311,2023-03-19 12:00:00,Solapur,Italian,Zomato,Wallet,Windy,1494.77,67,4,4.2,1,Delivered
+ORD00312,2023-03-19 18:00:00,Kolhapur,Chinese,Dunzo,Wallet,Cloudy,420.84,85,4,15.6,1,Delayed
+ORD00313,2023-03-20 00:00:00,Nashik,Indian,Uber Eats,Credit Card,Sunny,865.63,16,1,1.1,1,Pending
+ORD00314,2023-03-20 06:00:00,Kolhapur,South Indian,Swiggy,Credit Card,Windy,1038.95,38,4,2.4,0,Delivered
+ORD00315,2023-03-20 12:00:00,Nagpur,Continental,Uber Eats,Wallet,Cloudy,1081.21,18,2,20.2,1,Delivered
+ORD00316,2023-03-20 18:00:00,Solapur,Fast Food,Swiggy,UPI,Windy,385.63,33,4,20.7,1,Delivered
+ORD00317,2023-03-21 00:00:00,Nagpur,Chinese,Zomato,Wallet,Sunny,1015.59,40,4,10.2,1,Delivered
+ORD00318,2023-03-21 06:00:00,Mumbai,Desserts,Swiggy,Wallet,Cloudy,1245.72,89,4,6.5,0,Delayed
+ORD00319,2023-03-21 12:00:00,Kolhapur,Chinese,Uber Eats,Credit Card,Sunny,170.03,54,5,24.4,0,Delivered
+ORD00320,2023-03-21 18:00:00,Thane,Italian,Uber Eats,Credit Card,Cloudy,1376.13,64,3,6.5,0,Delivered
+ORD00321,2023-03-22 00:00:00,Solapur,Desserts,Uber Eats,Wallet,Rainy,141.31,57,5,16.3,1,Delivered
+ORD00322,2023-03-22 06:00:00,Aurangabad,Italian,Zomato,Wallet,Cloudy,598.36,89,4,29.0,1,Delivered
+ORD00323,2023-03-22 12:00:00,Nashik,South Indian,Zomato,Wallet,Windy,122.14,81,4,4.4,1,Delivered
+ORD00324,2023-03-22 18:00:00,Pune,Continental,Dunzo,Credit Card,Cloudy,208.0,26,4,28.2,0,Delayed
+ORD00325,2023-03-23 00:00:00,Thane,South Indian,Uber Eats,Wallet,Sunny,1375.64,81,4,5.5,0,Delivered
+ORD00326,2023-03-23 06:00:00,Thane,Indian,Swiggy,Wallet,Sunny,596.81,41,4,17.0,0,Delivered
+ORD00327,2023-03-23 12:00:00,Nagpur,Indian,Zomato,Cash on Delivery,Cloudy,694.68,68,4,11.3,0,Delivered
+ORD00328,2023-03-23 18:00:00,Kolhapur,South Indian,Uber Eats,UPI,Windy,401.48,80,2,28.9,0,Delivered
+ORD00329,2023-03-24 00:00:00,Solapur,Continental,Uber Eats,Debit Card,Rainy,935.93,63,1,8.2,1,Cancelled
+ORD00330,2023-03-24 06:00:00,Solapur,South Indian,Zomato,UPI,Windy,932.72,30,4,12.0,1,Delivered
+ORD00331,2023-03-24 12:00:00,Mumbai,Continental,Dunzo,Cash on Delivery,Rainy,621.08,16,3,29.5,1,Cancelled
+ORD00332,2023-03-24 18:00:00,Mumbai,Continental,Zomato,Debit Card,Sunny,566.25,74,4,16.1,0,Delivered
+ORD00333,2023-03-25 00:00:00,Nashik,Mughlai,Zomato,Wallet,Windy,1338.95,68,2,15.1,0,Delivered
+ORD00334,2023-03-25 06:00:00,Nagpur,Desserts,Swiggy,Cash on Delivery,Rainy,636.6,44,5,7.7,0,Delivered
+ORD00335,2023-03-25 12:00:00,Thane,Fast Food,Swiggy,Wallet,Cloudy,790.9,52,5,21.0,1,Delivered
+ORD00336,2023-03-25 18:00:00,Solapur,Continental,Dunzo,Credit Card,Sunny,496.63,42,5,0.4,0,Cancelled
+ORD00337,2023-03-26 00:00:00,Aurangabad,Italian,Uber Eats,Cash on Delivery,Cloudy,1201.48,39,4,1.5,1,Delivered
+ORD00338,2023-03-26 06:00:00,Nagpur,Continental,Zomato,Credit Card,Sunny,656.43,24,5,18.0,0,Delivered
+ORD00339,2023-03-26 12:00:00,Nashik,Continental,Dunzo,Cash on Delivery,Windy,819.06,74,5,10.3,1,Delivered
+ORD00340,2023-03-26 18:00:00,Nashik,Continental,Swiggy,Cash on Delivery,Windy,454.7,56,4,28.6,1,Delivered
+ORD00341,2023-03-27 00:00:00,Nagpur,Mughlai,Zomato,Credit Card,Sunny,1482.72,54,3,27.1,0,Delayed
+ORD00342,2023-03-27 06:00:00,Nashik,Desserts,Uber Eats,Debit Card,Sunny,508.09,56,5,21.4,1,Delivered
+ORD00343,2023-03-27 12:00:00,Nagpur,Mughlai,Swiggy,UPI,Sunny,1179.04,61,4,24.5,0,Delivered
+ORD00344,2023-03-27 18:00:00,Pune,Indian,Swiggy,Wallet,Windy,698.49,51,4,20.0,1,Delayed
+ORD00345,2023-03-28 00:00:00,Nagpur,Mughlai,Swiggy,Cash on Delivery,Rainy,388.7,36,3,3.8,0,Delivered
+ORD00346,2023-03-28 06:00:00,Kolhapur,Italian,Dunzo,Wallet,Cloudy,1219.61,71,2,23.0,0,Delivered
+ORD00347,2023-03-28 12:00:00,Nagpur,Italian,Uber Eats,Credit Card,Cloudy,567.05,41,5,6.3,1,Delivered
+ORD00348,2023-03-28 18:00:00,Nashik,Mughlai,Zomato,Wallet,Windy,1311.27,55,4,9.7,1,Delivered
+ORD00349,2023-03-29 00:00:00,Solapur,Desserts,Dunzo,Credit Card,Cloudy,1381.36,48,3,24.6,0,Delivered
+ORD00350,2023-03-29 06:00:00,Kolhapur,South Indian,Dunzo,Wallet,Sunny,1303.75,46,3,16.1,1,Delivered
+ORD00351,2023-03-29 12:00:00,Nashik,Fast Food,Dunzo,UPI,Rainy,149.01,80,4,25.8,0,Delivered
+ORD00352,2023-03-29 18:00:00,Mumbai,Desserts,Swiggy,UPI,Cloudy,1202.32,26,4,6.4,0,Delayed
+ORD00353,2023-03-30 00:00:00,Mumbai,Mughlai,Uber Eats,UPI,Rainy,675.88,54,3,18.2,1,Delivered
+ORD00354,2023-03-30 06:00:00,Solapur,Continental,Dunzo,UPI,Sunny,1323.21,87,5,2.5,0,Delivered
+ORD00355,2023-03-30 12:00:00,Solapur,Chinese,Zomato,UPI,Cloudy,993.14,87,2,19.3,0,Delivered
+ORD00356,2023-03-30 18:00:00,Kolhapur,Fast Food,Uber Eats,UPI,Windy,1267.1,24,4,22.9,1,Cancelled
+ORD00357,2023-03-31 00:00:00,Pune,Fast Food,Zomato,Credit Card,Rainy,799.2,62,4,17.5,0,Delivered
+ORD00358,2023-03-31 06:00:00,Solapur,Italian,Uber Eats,Cash on Delivery,Sunny,849.04,34,3,8.0,1,Delivered
+ORD00359,2023-03-31 12:00:00,Mumbai,Fast Food,Zomato,Wallet,Rainy,302.14,53,5,0.9,0,Delivered
+ORD00360,2023-03-31 18:00:00,Nagpur,Mughlai,Swiggy,UPI,Cloudy,1197.58,74,5,3.6,0,Delivered
+ORD00361,2023-04-01 00:00:00,Nashik,Continental,Dunzo,Credit Card,Cloudy,687.15,80,5,18.7,0,Cancelled
+ORD00362,2023-04-01 06:00:00,Mumbai,Continental,Zomato,Credit Card,Windy,800.11,79,2,28.0,1,Delivered
+ORD00363,2023-04-01 12:00:00,Mumbai,Indian,Uber Eats,Credit Card,Sunny,1199.14,65,2,6.2,1,Delivered
+ORD00364,2023-04-01 18:00:00,Pune,Continental,Dunzo,Cash on Delivery,Sunny,938.38,50,3,22.1,0,Delivered
+ORD00365,2023-04-02 00:00:00,Kolhapur,Desserts,Dunzo,Wallet,Windy,381.54,38,4,26.0,0,Delivered
+ORD00366,2023-04-02 06:00:00,Kolhapur,Continental,Uber Eats,Cash on Delivery,Windy,926.33,41,5,15.6,1,Cancelled
+ORD00367,2023-04-02 12:00:00,Thane,Italian,Zomato,Debit Card,Sunny,670.69,16,5,20.1,0,Delivered
+ORD00368,2023-04-02 18:00:00,Pune,Continental,Swiggy,Credit Card,Rainy,757.34,45,5,24.5,1,Delivered
+ORD00369,2023-04-03 00:00:00,Nagpur,Indian,Swiggy,Debit Card,Rainy,139.64,71,5,7.8,0,Delivered
+ORD00370,2023-04-03 06:00:00,Kolhapur,Chinese,Zomato,UPI,Windy,394.04,80,5,8.9,1,Delivered
+ORD00371,2023-04-03 12:00:00,Nashik,Mughlai,Dunzo,UPI,Rainy,493.45,43,3,0.0,0,Delivered
+ORD00372,2023-04-03 18:00:00,Solapur,Italian,Dunzo,Cash on Delivery,Sunny,1098.14,29,3,28.9,1,Delivered
+ORD00373,2023-04-04 00:00:00,Pune,Desserts,Dunzo,Wallet,Cloudy,116.09,26,4,27.5,1,Delivered
+ORD00374,2023-04-04 06:00:00,Solapur,Chinese,Dunzo,Debit Card,Cloudy,672.29,42,3,22.9,0,Delivered
+ORD00375,2023-04-04 12:00:00,Mumbai,Italian,Zomato,Wallet,Rainy,1393.64,38,2,2.4,0,Delivered
+ORD00376,2023-04-04 18:00:00,Nashik,South Indian,Dunzo,Cash on Delivery,Windy,256.63,35,4,13.4,1,Delivered
+ORD00377,2023-04-05 00:00:00,Nashik,Fast Food,Uber Eats,UPI,Windy,822.99,24,5,3.1,1,Cancelled
+ORD00378,2023-04-05 06:00:00,Mumbai,South Indian,Dunzo,Wallet,Windy,1201.13,32,2,0.5,0,Cancelled
+ORD00379,2023-04-05 12:00:00,Pune,Continental,Swiggy,Wallet,Windy,1419.54,28,5,18.5,0,Delivered
+ORD00380,2023-04-05 18:00:00,Mumbai,Chinese,Dunzo,UPI,Windy,1145.49,48,5,28.8,1,Delivered
+ORD00381,2023-04-06 00:00:00,Solapur,Continental,Zomato,Debit Card,Rainy,1108.79,72,4,27.1,0,Delivered
+ORD00382,2023-04-06 06:00:00,Thane,Fast Food,Swiggy,UPI,Cloudy,1257.08,36,2,20.9,1,Cancelled
+ORD00383,2023-04-06 12:00:00,Nashik,Italian,Zomato,Wallet,Cloudy,724.68,84,3,2.9,0,Pending
+ORD00384,2023-04-06 18:00:00,Aurangabad,Fast Food,Zomato,Debit Card,Rainy,1228.18,50,5,8.2,1,Pending
+ORD00385,2023-04-07 00:00:00,Aurangabad,Indian,Swiggy,Debit Card,Windy,111.15,59,5,9.6,1,Cancelled
+ORD00386,2023-04-07 06:00:00,Solapur,Fast Food,Zomato,UPI,Rainy,1394.39,50,5,22.9,1,Delivered
+ORD00387,2023-04-07 12:00:00,Nagpur,Indian,Zomato,Wallet,Cloudy,720.63,36,4,24.1,0,Cancelled
+ORD00388,2023-04-07 18:00:00,Kolhapur,Fast Food,Dunzo,Cash on Delivery,Sunny,874.73,75,2,11.6,1,Delivered
+ORD00389,2023-04-08 00:00:00,Mumbai,Mughlai,Uber Eats,Wallet,Rainy,456.84,70,2,12.5,0,Delivered
+ORD00390,2023-04-08 06:00:00,Mumbai,Indian,Zomato,Credit Card,Windy,1139.54,47,5,1.3,1,Delivered
+ORD00391,2023-04-08 12:00:00,Nagpur,Chinese,Zomato,Cash on Delivery,Cloudy,207.29,59,3,8.7,1,Delayed
+ORD00392,2023-04-08 18:00:00,Nagpur,Continental,Zomato,Debit Card,Cloudy,1321.69,50,3,13.5,0,Pending
+ORD00393,2023-04-09 00:00:00,Solapur,Desserts,Dunzo,Cash on Delivery,Cloudy,1259.36,34,4,3.5,1,Delivered
+ORD00394,2023-04-09 06:00:00,Solapur,Continental,Uber Eats,Debit Card,Cloudy,402.48,32,1,13.6,0,Delivered
+ORD00395,2023-04-09 12:00:00,Nagpur,South Indian,Swiggy,Debit Card,Windy,1233.05,52,3,25.6,1,Cancelled
+ORD00396,2023-04-09 18:00:00,Nashik,Continental,Dunzo,Cash on Delivery,Sunny,1200.9,81,4,17.4,1,Delivered
+ORD00397,2023-04-10 00:00:00,Solapur,Italian,Dunzo,Debit Card,Cloudy,985.1,37,3,2.4,1,Delivered
+ORD00398,2023-04-10 06:00:00,Thane,Mughlai,Uber Eats,Debit Card,Rainy,622.93,30,2,5.8,0,Delivered
+ORD00399,2023-04-10 12:00:00,Solapur,Fast Food,Uber Eats,Credit Card,Sunny,480.1,73,5,14.2,0,Delivered
+ORD00400,2023-04-10 18:00:00,Mumbai,South Indian,Dunzo,Wallet,Cloudy,424.5,83,5,10.8,1,Delivered
+ORD00401,2023-04-11 00:00:00,Solapur,Italian,Swiggy,Wallet,Sunny,546.05,82,3,10.8,0,Delivered
+ORD00402,2023-04-11 06:00:00,Nashik,Italian,Dunzo,Credit Card,Rainy,1364.98,35,5,15.9,0,Delayed
+ORD00403,2023-04-11 12:00:00,Nagpur,Indian,Uber Eats,Cash on Delivery,Cloudy,208.7,84,4,17.5,0,Delivered
+ORD00404,2023-04-11 18:00:00,Mumbai,Continental,Swiggy,UPI,Rainy,1260.42,26,4,23.9,0,Cancelled
+ORD00405,2023-04-12 00:00:00,Solapur,Chinese,Uber Eats,UPI,Windy,588.45,30,5,10.2,1,Delivered
+ORD00406,2023-04-12 06:00:00,Nashik,Desserts,Swiggy,UPI,Cloudy,830.24,28,5,24.2,0,Delivered
+ORD00407,2023-04-12 12:00:00,Thane,Chinese,Zomato,Credit Card,Cloudy,1212.28,75,5,10.2,1,Delivered
+ORD00408,2023-04-12 18:00:00,Solapur,South Indian,Uber Eats,Credit Card,Cloudy,1338.13,85,2,1.7,0,Delivered
+ORD00409,2023-04-13 00:00:00,Nashik,Mughlai,Uber Eats,Debit Card,Cloudy,582.69,60,2,16.6,0,Pending
+ORD00410,2023-04-13 06:00:00,Thane,Chinese,Dunzo,UPI,Windy,746.58,46,5,17.6,0,Delivered
+ORD00411,2023-04-13 12:00:00,Nagpur,Fast Food,Uber Eats,Cash on Delivery,Cloudy,680.32,29,4,28.0,0,Delivered
+ORD00412,2023-04-13 18:00:00,Solapur,Chinese,Uber Eats,Cash on Delivery,Sunny,118.55,58,3,21.8,0,Delivered
+ORD00413,2023-04-14 00:00:00,Thane,South Indian,Zomato,UPI,Cloudy,514.32,31,5,27.5,1,Delayed
+ORD00414,2023-04-14 06:00:00,Mumbai,Desserts,Uber Eats,UPI,Windy,742.86,55,5,27.3,0,Delivered
+ORD00415,2023-04-14 12:00:00,Nagpur,Chinese,Zomato,UPI,Cloudy,675.53,68,5,18.1,0,Delivered
+ORD00416,2023-04-14 18:00:00,Mumbai,Fast Food,Zomato,Credit Card,Sunny,1110.7,58,3,15.8,0,Delivered
+ORD00417,2023-04-15 00:00:00,Aurangabad,Indian,Zomato,Credit Card,Windy,638.73,19,5,16.7,0,Cancelled
+ORD00418,2023-04-15 06:00:00,Pune,Mughlai,Zomato,Credit Card,Windy,785.13,41,1,29.3,1,Delivered
+ORD00419,2023-04-15 12:00:00,Solapur,South Indian,Swiggy,Wallet,Sunny,701.45,57,1,23.2,1,Delivered
+ORD00420,2023-04-15 18:00:00,Thane,Indian,Dunzo,Cash on Delivery,Sunny,1136.88,45,4,3.2,0,Delivered
+ORD00421,2023-04-16 00:00:00,Pune,Indian,Swiggy,Cash on Delivery,Sunny,1308.16,31,2,23.4,0,Delivered
+ORD00422,2023-04-16 06:00:00,Pune,Indian,Uber Eats,Debit Card,Sunny,844.64,68,3,5.1,1,Delivered
+ORD00423,2023-04-16 12:00:00,Thane,Italian,Swiggy,Credit Card,Sunny,1205.21,76,4,13.4,0,Delivered
+ORD00424,2023-04-16 18:00:00,Nagpur,Mughlai,Swiggy,Wallet,Windy,515.5,46,3,6.3,1,Delivered
+ORD00425,2023-04-17 00:00:00,Solapur,Desserts,Uber Eats,Wallet,Windy,857.92,54,3,20.7,0,Delivered
+ORD00426,2023-04-17 06:00:00,Aurangabad,Continental,Uber Eats,Cash on Delivery,Cloudy,583.32,27,3,26.3,1,Delivered
+ORD00427,2023-04-17 12:00:00,Mumbai,Mughlai,Uber Eats,Credit Card,Cloudy,679.88,49,4,8.7,1,Delivered
+ORD00428,2023-04-17 18:00:00,Nashik,Italian,Swiggy,Debit Card,Rainy,1125.38,19,4,2.5,1,Delayed
+ORD00429,2023-04-18 00:00:00,Mumbai,Continental,Swiggy,Credit Card,Cloudy,1334.33,87,5,9.0,0,Delayed
+ORD00430,2023-04-18 06:00:00,Nashik,Mughlai,Uber Eats,UPI,Cloudy,270.09,43,5,20.2,0,Delivered
+ORD00431,2023-04-18 12:00:00,Mumbai,Indian,Dunzo,Credit Card,Sunny,988.49,84,4,9.9,0,Cancelled
+ORD00432,2023-04-18 18:00:00,Thane,South Indian,Dunzo,UPI,Sunny,915.0,39,5,8.3,0,Delivered
+ORD00433,2023-04-19 00:00:00,Aurangabad,Continental,Zomato,UPI,Cloudy,265.78,36,2,5.5,0,Pending
+ORD00434,2023-04-19 06:00:00,Solapur,Fast Food,Uber Eats,Debit Card,Rainy,396.65,80,3,14.9,0,Delivered
+ORD00435,2023-04-19 12:00:00,Nashik,Fast Food,Zomato,Cash on Delivery,Sunny,535.4,59,5,8.3,1,Delivered
+ORD00436,2023-04-19 18:00:00,Solapur,Chinese,Dunzo,Credit Card,Cloudy,333.7,83,4,21.9,1,Delivered
+ORD00437,2023-04-20 00:00:00,Solapur,Continental,Zomato,UPI,Cloudy,441.22,86,5,2.3,0,Pending
+ORD00438,2023-04-20 06:00:00,Solapur,South Indian,Uber Eats,Credit Card,Windy,474.64,15,4,19.9,0,Delivered
+ORD00439,2023-04-20 12:00:00,Kolhapur,Desserts,Uber Eats,Cash on Delivery,Rainy,569.94,58,5,7.1,1,Delivered
+ORD00440,2023-04-20 18:00:00,Nagpur,Italian,Uber Eats,Cash on Delivery,Windy,1149.15,89,4,14.7,0,Delivered
+ORD00441,2023-04-21 00:00:00,Mumbai,Indian,Swiggy,Wallet,Rainy,900.68,53,4,8.6,1,Delivered
+ORD00442,2023-04-21 06:00:00,Solapur,Chinese,Zomato,Cash on Delivery,Sunny,1480.75,68,4,21.7,0,Delivered
+ORD00443,2023-04-21 12:00:00,Mumbai,Fast Food,Dunzo,Debit Card,Rainy,680.63,89,5,28.4,0,Delivered
+ORD00444,2023-04-21 18:00:00,Solapur,Italian,Dunzo,UPI,Cloudy,1155.41,43,4,27.5,0,Delivered
+ORD00445,2023-04-22 00:00:00,Nashik,Italian,Dunzo,Wallet,Cloudy,1320.06,68,5,17.5,0,Delayed
+ORD00446,2023-04-22 06:00:00,Nagpur,Indian,Swiggy,Debit Card,Rainy,1050.57,30,3,13.9,1,Delivered
+ORD00447,2023-04-22 12:00:00,Nagpur,Desserts,Swiggy,Credit Card,Rainy,676.61,34,2,24.5,1,Delivered
+ORD00448,2023-04-22 18:00:00,Thane,Desserts,Uber Eats,UPI,Rainy,1155.03,60,4,20.5,0,Delivered
+ORD00449,2023-04-23 00:00:00,Kolhapur,Continental,Dunzo,Cash on Delivery,Windy,385.13,81,4,5.5,1,Delivered
+ORD00450,2023-04-23 06:00:00,Thane,Fast Food,Swiggy,UPI,Rainy,558.57,79,5,24.6,0,Cancelled
+ORD00451,2023-04-23 12:00:00,Thane,Desserts,Uber Eats,Credit Card,Sunny,865.36,72,3,12.9,1,Cancelled
+ORD00452,2023-04-23 18:00:00,Thane,South Indian,Dunzo,Wallet,Windy,905.57,67,4,5.7,1,Delivered
+ORD00453,2023-04-24 00:00:00,Thane,Desserts,Zomato,Wallet,Windy,131.0,15,4,8.5,0,Delayed
+ORD00454,2023-04-24 06:00:00,Thane,Italian,Uber Eats,Wallet,Rainy,1423.16,80,4,8.0,0,Delayed
+ORD00455,2023-04-24 12:00:00,Aurangabad,Indian,Swiggy,Cash on Delivery,Sunny,1075.28,43,5,15.6,0,Delayed
+ORD00456,2023-04-24 18:00:00,Nagpur,South Indian,Swiggy,Debit Card,Windy,793.99,84,3,7.0,1,Delivered
+ORD00457,2023-04-25 00:00:00,Thane,Continental,Uber Eats,Debit Card,Cloudy,1406.38,22,4,3.7,1,Delivered
+ORD00458,2023-04-25 06:00:00,Solapur,Fast Food,Uber Eats,UPI,Windy,714.73,43,5,3.7,1,Delivered
+ORD00459,2023-04-25 12:00:00,Nagpur,Continental,Swiggy,Cash on Delivery,Rainy,1472.61,65,5,17.5,1,Delivered
+ORD00460,2023-04-25 18:00:00,Nagpur,Italian,Zomato,Wallet,Sunny,817.2,47,4,22.0,0,Delivered
+ORD00461,2023-04-26 00:00:00,Pune,South Indian,Dunzo,Wallet,Rainy,260.0,17,4,9.6,0,Cancelled
+ORD00462,2023-04-26 06:00:00,Aurangabad,South Indian,Zomato,Credit Card,Cloudy,1170.72,74,3,1.0,1,Delivered
+ORD00463,2023-04-26 12:00:00,Thane,South Indian,Uber Eats,Credit Card,Cloudy,1050.46,49,4,3.8,0,Delivered
+ORD00464,2023-04-26 18:00:00,Mumbai,Italian,Zomato,Wallet,Cloudy,1182.18,83,5,27.4,1,Delivered
+ORD00465,2023-04-27 00:00:00,Nashik,Italian,Swiggy,Wallet,Rainy,1432.02,34,4,14.8,0,Delivered
+ORD00466,2023-04-27 06:00:00,Kolhapur,Continental,Uber Eats,Cash on Delivery,Windy,1187.09,87,3,13.6,0,Delivered
+ORD00467,2023-04-27 12:00:00,Solapur,Chinese,Dunzo,Debit Card,Rainy,955.87,53,3,1.1,0,Cancelled
+ORD00468,2023-04-27 18:00:00,Mumbai,Continental,Swiggy,Credit Card,Sunny,1300.23,18,3,21.9,1,Delivered
+ORD00469,2023-04-28 00:00:00,Aurangabad,Fast Food,Swiggy,Debit Card,Windy,1042.55,33,3,15.8,0,Cancelled
+ORD00470,2023-04-28 06:00:00,Nashik,Indian,Dunzo,Cash on Delivery,Cloudy,671.37,59,2,6.1,1,Delayed
+ORD00471,2023-04-28 12:00:00,Aurangabad,South Indian,Dunzo,Wallet,Rainy,1339.87,57,4,3.3,0,Delivered
+ORD00472,2023-04-28 18:00:00,Solapur,Chinese,Zomato,Debit Card,Cloudy,410.66,27,2,11.5,1,Delayed
+ORD00473,2023-04-29 00:00:00,Nagpur,Indian,Uber Eats,Wallet,Cloudy,1100.5,27,3,25.1,1,Delivered
+ORD00474,2023-04-29 06:00:00,Nashik,Chinese,Dunzo,Wallet,Sunny,1334.19,74,4,26.0,0,Delivered
+ORD00475,2023-04-29 12:00:00,Nagpur,Desserts,Dunzo,UPI,Windy,1123.84,71,3,18.1,1,Delivered
+ORD00476,2023-04-29 18:00:00,Solapur,Desserts,Uber Eats,Debit Card,Sunny,1076.19,66,2,21.8,0,Delivered
+ORD00477,2023-04-30 00:00:00,Mumbai,Mughlai,Dunzo,Debit Card,Sunny,1153.69,67,3,3.5,0,Cancelled
+ORD00478,2023-04-30 06:00:00,Solapur,Desserts,Dunzo,Wallet,Sunny,751.08,57,3,17.6,0,Delivered
+ORD00479,2023-04-30 12:00:00,Mumbai,Continental,Zomato,Cash on Delivery,Cloudy,1323.84,86,4,20.0,1,Delivered
+ORD00480,2023-04-30 18:00:00,Nashik,Desserts,Swiggy,UPI,Sunny,384.81,86,2,6.0,1,Delivered
+ORD00481,2023-05-01 00:00:00,Nashik,Italian,Swiggy,Wallet,Sunny,278.34,56,5,26.4,1,Delivered
+ORD00482,2023-05-01 06:00:00,Thane,South Indian,Swiggy,Credit Card,Windy,499.71,40,5,5.8,1,Delivered
+ORD00483,2023-05-01 12:00:00,Aurangabad,Continental,Swiggy,Credit Card,Windy,844.21,37,5,9.4,1,Cancelled
+ORD00484,2023-05-01 18:00:00,Thane,Indian,Dunzo,UPI,Sunny,814.79,57,4,18.6,0,Delivered
+ORD00485,2023-05-02 00:00:00,Aurangabad,Mughlai,Uber Eats,Cash on Delivery,Windy,1248.84,42,5,19.2,1,Delivered
+ORD00486,2023-05-02 06:00:00,Thane,Mughlai,Uber Eats,Wallet,Windy,666.4,23,4,21.0,0,Delivered
+ORD00487,2023-05-02 12:00:00,Nagpur,Mughlai,Zomato,Debit Card,Sunny,778.08,34,1,3.4,1,Delivered
+ORD00488,2023-05-02 18:00:00,Nashik,Indian,Zomato,UPI,Cloudy,118.71,70,4,25.5,1,Delivered
+ORD00489,2023-05-03 00:00:00,Mumbai,Indian,Dunzo,Cash on Delivery,Sunny,673.63,53,5,16.0,1,Pending
+ORD00490,2023-05-03 06:00:00,Aurangabad,Indian,Uber Eats,Debit Card,Windy,1006.88,65,3,14.1,1,Delivered
+ORD00491,2023-05-03 12:00:00,Solapur,Indian,Uber Eats,Credit Card,Cloudy,121.71,26,1,29.4,0,Delivered
+ORD00492,2023-05-03 18:00:00,Aurangabad,Mughlai,Swiggy,Credit Card,Rainy,493.23,69,5,22.2,1,Delivered
+ORD00493,2023-05-04 00:00:00,Mumbai,Mughlai,Dunzo,Debit Card,Cloudy,391.14,25,5,3.5,0,Delivered
+ORD00494,2023-05-04 06:00:00,Thane,Chinese,Dunzo,UPI,Windy,158.78,40,3,22.7,1,Delivered
+ORD00495,2023-05-04 12:00:00,Aurangabad,Continental,Swiggy,Credit Card,Cloudy,770.96,56,4,2.9,1,Delivered
+ORD00496,2023-05-04 18:00:00,Kolhapur,South Indian,Dunzo,Wallet,Sunny,354.41,41,3,0.8,1,Delivered
+ORD00497,2023-05-05 00:00:00,Nagpur,Desserts,Dunzo,Debit Card,Rainy,1140.31,25,5,12.1,1,Cancelled
+ORD00498,2023-05-05 06:00:00,Nashik,Desserts,Zomato,Debit Card,Rainy,1287.1,52,3,29.8,0,Delivered
+ORD00499,2023-05-05 12:00:00,Mumbai,Italian,Uber Eats,Credit Card,Rainy,863.82,57,3,5.2,0,Delivered
+ORD00500,2023-05-05 18:00:00,Nashik,Mughlai,Dunzo,UPI,Windy,1474.39,33,5,20.2,1,Delivered
+ORD00501,2023-05-06 00:00:00,Kolhapur,Italian,Zomato,Wallet,Windy,730.67,78,4,5.2,0,Delivered
+ORD00502,2023-05-06 06:00:00,Aurangabad,Continental,Uber Eats,UPI,Rainy,818.72,20,4,21.7,0,Pending
+ORD00503,2023-05-06 12:00:00,Aurangabad,Continental,Swiggy,Cash on Delivery,Cloudy,1484.9,60,4,15.2,1,Delivered
+ORD00504,2023-05-06 18:00:00,Solapur,Italian,Zomato,Cash on Delivery,Rainy,424.17,56,3,20.4,1,Delivered
+ORD00505,2023-05-07 00:00:00,Kolhapur,Mughlai,Zomato,Credit Card,Cloudy,1419.56,79,4,6.1,1,Delivered
+ORD00506,2023-05-07 06:00:00,Mumbai,Italian,Uber Eats,Credit Card,Cloudy,159.97,86,3,22.4,0,Pending
+ORD00507,2023-05-07 12:00:00,Solapur,Desserts,Swiggy,Credit Card,Windy,724.94,73,4,29.9,1,Delivered
+ORD00508,2023-05-07 18:00:00,Nagpur,Chinese,Zomato,Cash on Delivery,Cloudy,198.0,66,3,20.0,0,Delivered
+ORD00509,2023-05-08 00:00:00,Solapur,Desserts,Dunzo,UPI,Rainy,1120.93,61,4,14.8,1,Delivered
+ORD00510,2023-05-08 06:00:00,Pune,Fast Food,Dunzo,UPI,Windy,951.77,21,5,27.7,0,Delivered
+ORD00511,2023-05-08 12:00:00,Mumbai,Mughlai,Dunzo,Credit Card,Sunny,1089.29,25,5,0.5,1,Delivered
+ORD00512,2023-05-08 18:00:00,Pune,Mughlai,Swiggy,Wallet,Sunny,624.27,75,4,21.9,0,Delivered
+ORD00513,2023-05-09 00:00:00,Kolhapur,South Indian,Zomato,UPI,Windy,617.27,82,3,26.7,0,Delayed
+ORD00514,2023-05-09 06:00:00,Thane,Indian,Dunzo,Cash on Delivery,Rainy,163.45,39,4,1.9,1,Delivered
+ORD00515,2023-05-09 12:00:00,Pune,Fast Food,Swiggy,Debit Card,Sunny,589.92,26,5,13.5,1,Delivered
+ORD00516,2023-05-09 18:00:00,Nagpur,Continental,Dunzo,Debit Card,Sunny,1401.0,40,3,6.1,0,Cancelled
+ORD00517,2023-05-10 00:00:00,Solapur,Mughlai,Uber Eats,Debit Card,Cloudy,630.92,26,5,17.0,1,Delivered
+ORD00518,2023-05-10 06:00:00,Thane,Italian,Zomato,Wallet,Cloudy,1263.91,57,3,19.5,0,Delayed
+ORD00519,2023-05-10 12:00:00,Solapur,Fast Food,Zomato,Credit Card,Rainy,1279.26,65,5,9.1,1,Delivered
+ORD00520,2023-05-10 18:00:00,Pune,South Indian,Swiggy,Cash on Delivery,Windy,622.54,51,5,13.8,1,Delivered
+ORD00521,2023-05-11 00:00:00,Solapur,Continental,Swiggy,Wallet,Rainy,984.78,60,5,8.4,0,Delivered
+ORD00522,2023-05-11 06:00:00,Kolhapur,Indian,Zomato,Cash on Delivery,Windy,233.52,67,3,11.1,1,Delivered
+ORD00523,2023-05-11 12:00:00,Thane,Indian,Dunzo,Cash on Delivery,Sunny,245.15,27,1,4.8,0,Delivered
+ORD00524,2023-05-11 18:00:00,Kolhapur,South Indian,Dunzo,Credit Card,Cloudy,168.12,68,4,26.6,0,Delayed
+ORD00525,2023-05-12 00:00:00,Pune,South Indian,Uber Eats,Debit Card,Rainy,913.42,71,3,0.3,1,Delayed
+ORD00526,2023-05-12 06:00:00,Kolhapur,Italian,Dunzo,Credit Card,Rainy,696.5,18,1,26.5,1,Delivered
+ORD00527,2023-05-12 12:00:00,Nagpur,Mughlai,Swiggy,Wallet,Windy,867.25,89,4,17.2,0,Delivered
+ORD00528,2023-05-12 18:00:00,Pune,Indian,Swiggy,Wallet,Windy,829.5,63,4,9.9,0,Delivered
+ORD00529,2023-05-13 00:00:00,Pune,Continental,Dunzo,Wallet,Rainy,590.28,21,4,21.7,0,Pending
+ORD00530,2023-05-13 06:00:00,Pune,Fast Food,Swiggy,Credit Card,Windy,1048.46,25,4,15.2,1,Delivered
+ORD00531,2023-05-13 12:00:00,Mumbai,Continental,Zomato,Cash on Delivery,Rainy,1161.9,68,2,15.0,0,Delivered
+ORD00532,2023-05-13 18:00:00,Solapur,Chinese,Zomato,Cash on Delivery,Rainy,120.48,59,5,3.3,0,Delivered
+ORD00533,2023-05-14 00:00:00,Mumbai,Chinese,Dunzo,UPI,Rainy,390.14,37,3,11.7,0,Delivered
+ORD00534,2023-05-14 06:00:00,Mumbai,South Indian,Zomato,Wallet,Sunny,1098.53,42,4,7.2,0,Delayed
+ORD00535,2023-05-14 12:00:00,Nagpur,Italian,Zomato,Cash on Delivery,Windy,641.27,71,4,0.5,0,Delivered
+ORD00536,2023-05-14 18:00:00,Thane,Chinese,Uber Eats,UPI,Cloudy,1027.48,40,5,10.8,0,Delivered
+ORD00537,2023-05-15 00:00:00,Solapur,Indian,Uber Eats,Cash on Delivery,Cloudy,585.75,39,2,2.7,0,Delivered
+ORD00538,2023-05-15 06:00:00,Kolhapur,Continental,Zomato,Wallet,Windy,647.06,68,4,7.7,0,Delivered
+ORD00539,2023-05-15 12:00:00,Aurangabad,Continental,Dunzo,Debit Card,Rainy,322.15,43,4,2.8,1,Delivered
+ORD00540,2023-05-15 18:00:00,Pune,South Indian,Uber Eats,Wallet,Cloudy,461.52,50,3,3.0,0,Delivered
+ORD00541,2023-05-16 00:00:00,Kolhapur,Mughlai,Swiggy,Credit Card,Cloudy,947.58,28,4,6.0,1,Delivered
+ORD00542,2023-05-16 06:00:00,Pune,Mughlai,Swiggy,Cash on Delivery,Windy,706.43,49,5,30.0,1,Delivered
+ORD00543,2023-05-16 12:00:00,Nagpur,Fast Food,Swiggy,Cash on Delivery,Cloudy,1184.02,44,5,0.1,1,Delivered
+ORD00544,2023-05-16 18:00:00,Pune,South Indian,Dunzo,Credit Card,Rainy,1293.62,31,1,19.2,1,Delivered
+ORD00545,2023-05-17 00:00:00,Mumbai,Desserts,Zomato,Credit Card,Windy,858.3,81,3,4.2,0,Cancelled
+ORD00546,2023-05-17 06:00:00,Solapur,Fast Food,Swiggy,Debit Card,Rainy,1161.57,44,3,27.6,0,Delivered
+ORD00547,2023-05-17 12:00:00,Aurangabad,Desserts,Dunzo,Cash on Delivery,Cloudy,529.67,59,4,2.8,0,Delivered
+ORD00548,2023-05-17 18:00:00,Nashik,Mughlai,Uber Eats,Cash on Delivery,Cloudy,680.96,65,3,28.7,0,Delivered
+ORD00549,2023-05-18 00:00:00,Pune,South Indian,Zomato,Debit Card,Rainy,1097.89,61,3,18.3,1,Delivered
+ORD00550,2023-05-18 06:00:00,Kolhapur,Desserts,Uber Eats,UPI,Sunny,640.7,67,5,0.0,1,Delivered
+ORD00551,2023-05-18 12:00:00,Mumbai,South Indian,Dunzo,Debit Card,Cloudy,923.91,78,5,26.8,1,Delayed
+ORD00552,2023-05-18 18:00:00,Nashik,South Indian,Swiggy,Wallet,Sunny,359.52,52,1,15.7,0,Delivered
+ORD00553,2023-05-19 00:00:00,Aurangabad,Mughlai,Swiggy,Cash on Delivery,Cloudy,939.68,78,3,7.9,1,Delivered
+ORD00554,2023-05-19 06:00:00,Nashik,Fast Food,Dunzo,Credit Card,Sunny,1306.12,21,4,23.0,0,Cancelled
+ORD00555,2023-05-19 12:00:00,Mumbai,Fast Food,Swiggy,Wallet,Sunny,1316.1,36,3,27.8,0,Delivered
+ORD00556,2023-05-19 18:00:00,Solapur,South Indian,Zomato,Cash on Delivery,Sunny,1114.08,55,4,14.5,0,Delayed
+ORD00557,2023-05-20 00:00:00,Solapur,Chinese,Dunzo,Debit Card,Rainy,1144.05,88,4,9.5,1,Delivered
+ORD00558,2023-05-20 06:00:00,Thane,Italian,Uber Eats,Wallet,Sunny,881.1,24,5,23.7,0,Pending
+ORD00559,2023-05-20 12:00:00,Solapur,Mughlai,Dunzo,Cash on Delivery,Sunny,918.54,71,5,20.5,1,Cancelled
+ORD00560,2023-05-20 18:00:00,Thane,Italian,Zomato,UPI,Sunny,287.11,21,4,26.7,1,Delayed
+ORD00561,2023-05-21 00:00:00,Nashik,Italian,Zomato,UPI,Cloudy,721.4,64,4,20.8,1,Delayed
+ORD00562,2023-05-21 06:00:00,Nagpur,Fast Food,Dunzo,Credit Card,Sunny,731.09,66,3,7.3,0,Pending
+ORD00563,2023-05-21 12:00:00,Kolhapur,Fast Food,Dunzo,Cash on Delivery,Cloudy,1441.9,47,4,27.9,1,Delivered
+ORD00564,2023-05-21 18:00:00,Kolhapur,Chinese,Swiggy,UPI,Sunny,703.52,15,4,3.1,1,Delivered
+ORD00565,2023-05-22 00:00:00,Nashik,Italian,Zomato,Debit Card,Sunny,869.08,67,2,8.0,0,Delivered
+ORD00566,2023-05-22 06:00:00,Pune,Italian,Dunzo,Cash on Delivery,Rainy,846.55,74,3,15.6,0,Delivered
+ORD00567,2023-05-22 12:00:00,Pune,South Indian,Dunzo,Debit Card,Cloudy,991.47,48,3,17.0,0,Delayed
+ORD00568,2023-05-22 18:00:00,Solapur,Fast Food,Zomato,Debit Card,Sunny,1147.53,18,5,0.5,0,Delivered
+ORD00569,2023-05-23 00:00:00,Kolhapur,Italian,Dunzo,UPI,Cloudy,415.06,31,3,23.4,1,Delayed
+ORD00570,2023-05-23 06:00:00,Kolhapur,Continental,Swiggy,Cash on Delivery,Cloudy,840.21,18,3,10.8,1,Cancelled
+ORD00571,2023-05-23 12:00:00,Thane,Chinese,Zomato,Wallet,Windy,1256.28,57,4,12.2,0,Delivered
+ORD00572,2023-05-23 18:00:00,Nagpur,Desserts,Swiggy,UPI,Rainy,748.36,18,4,24.3,1,Delivered
+ORD00573,2023-05-24 00:00:00,Mumbai,Continental,Swiggy,UPI,Rainy,489.84,15,2,11.4,1,Delivered
+ORD00574,2023-05-24 06:00:00,Pune,Continental,Swiggy,Cash on Delivery,Rainy,1016.59,85,5,1.4,0,Delivered
+ORD00575,2023-05-24 12:00:00,Kolhapur,Desserts,Swiggy,Cash on Delivery,Windy,1253.27,64,5,5.3,1,Delivered
+ORD00576,2023-05-24 18:00:00,Thane,Mughlai,Zomato,Debit Card,Windy,188.4,87,4,28.7,1,Delayed
+ORD00577,2023-05-25 00:00:00,Aurangabad,Mughlai,Swiggy,Cash on Delivery,Rainy,1187.51,75,4,2.1,1,Cancelled
+ORD00578,2023-05-25 06:00:00,Thane,Chinese,Swiggy,Debit Card,Windy,1250.31,49,1,10.6,0,Delivered
+ORD00579,2023-05-25 12:00:00,Pune,Continental,Dunzo,UPI,Windy,746.13,22,3,15.1,1,Delivered
+ORD00580,2023-05-25 18:00:00,Pune,Italian,Zomato,Credit Card,Windy,1476.63,38,5,14.8,0,Delivered
+ORD00581,2023-05-26 00:00:00,Thane,Fast Food,Zomato,Wallet,Rainy,1201.39,50,2,0.1,1,Delivered
+ORD00582,2023-05-26 06:00:00,Mumbai,Chinese,Uber Eats,UPI,Rainy,1183.13,64,3,15.0,0,Delivered
+ORD00583,2023-05-26 12:00:00,Nashik,South Indian,Zomato,Cash on Delivery,Rainy,1146.97,57,4,11.5,1,Delivered
+ORD00584,2023-05-26 18:00:00,Pune,Desserts,Zomato,Wallet,Windy,310.85,41,3,29.2,0,Delivered
+ORD00585,2023-05-27 00:00:00,Thane,Continental,Uber Eats,Credit Card,Rainy,404.12,46,5,4.8,0,Delivered
+ORD00586,2023-05-27 06:00:00,Kolhapur,Chinese,Zomato,Credit Card,Windy,749.59,32,2,10.6,1,Delayed
+ORD00587,2023-05-27 12:00:00,Thane,Indian,Zomato,Debit Card,Sunny,469.61,42,5,12.6,0,Delivered
+ORD00588,2023-05-27 18:00:00,Nagpur,Indian,Zomato,Wallet,Windy,681.34,43,4,11.7,1,Delivered
+ORD00589,2023-05-28 00:00:00,Nashik,Mughlai,Zomato,Debit Card,Cloudy,1343.85,30,5,20.0,1,Delivered
+ORD00590,2023-05-28 06:00:00,Aurangabad,Desserts,Uber Eats,UPI,Rainy,1254.06,61,3,6.5,1,Delivered
+ORD00591,2023-05-28 12:00:00,Mumbai,Fast Food,Zomato,Wallet,Rainy,982.06,73,4,6.6,0,Delivered
+ORD00592,2023-05-28 18:00:00,Solapur,Italian,Zomato,UPI,Cloudy,1301.37,45,5,21.9,1,Delivered
+ORD00593,2023-05-29 00:00:00,Aurangabad,Fast Food,Uber Eats,Debit Card,Windy,1197.28,18,4,15.0,1,Delivered
+ORD00594,2023-05-29 06:00:00,Nashik,Fast Food,Dunzo,Wallet,Sunny,700.58,51,4,12.5,1,Delivered
+ORD00595,2023-05-29 12:00:00,Nashik,Fast Food,Swiggy,Debit Card,Cloudy,381.49,31,4,5.1,0,Delivered
+ORD00596,2023-05-29 18:00:00,Nashik,Desserts,Dunzo,Wallet,Cloudy,819.88,53,5,5.6,0,Delivered
+ORD00597,2023-05-30 00:00:00,Aurangabad,Fast Food,Uber Eats,Debit Card,Windy,1130.72,62,4,0.3,1,Delivered
+ORD00598,2023-05-30 06:00:00,Kolhapur,South Indian,Swiggy,Credit Card,Rainy,710.99,60,5,2.7,0,Delivered
+ORD00599,2023-05-30 12:00:00,Nashik,Desserts,Uber Eats,Debit Card,Windy,1033.48,62,3,16.7,0,Cancelled
+ORD00600,2023-05-30 18:00:00,Thane,South Indian,Uber Eats,Credit Card,Cloudy,232.06,53,4,26.8,0,Cancelled
+ORD00601,2023-05-31 00:00:00,Aurangabad,Desserts,Zomato,Debit Card,Cloudy,1147.21,18,5,8.6,1,Delivered
+ORD00602,2023-05-31 06:00:00,Solapur,Mughlai,Swiggy,Wallet,Rainy,1237.8,44,4,9.8,1,Delivered
+ORD00603,2023-05-31 12:00:00,Nashik,Chinese,Zomato,Wallet,Rainy,1089.57,44,5,3.5,1,Delivered
+ORD00604,2023-05-31 18:00:00,Thane,Indian,Swiggy,Wallet,Rainy,1454.17,36,5,11.7,0,Delayed
+ORD00605,2023-06-01 00:00:00,Kolhapur,Fast Food,Uber Eats,Cash on Delivery,Windy,1257.31,89,4,1.1,0,Delivered
+ORD00606,2023-06-01 06:00:00,Nagpur,Mughlai,Uber Eats,UPI,Rainy,1364.33,80,2,27.5,1,Delivered
+ORD00607,2023-06-01 12:00:00,Kolhapur,Chinese,Dunzo,Wallet,Cloudy,1407.0,26,1,20.2,1,Delivered
+ORD00608,2023-06-01 18:00:00,Solapur,Indian,Swiggy,Credit Card,Cloudy,1221.89,50,5,29.7,1,Delivered
+ORD00609,2023-06-02 00:00:00,Nashik,Continental,Zomato,Wallet,Sunny,1043.96,32,5,26.5,1,Delivered
+ORD00610,2023-06-02 06:00:00,Solapur,Italian,Dunzo,Cash on Delivery,Windy,108.01,67,3,14.2,0,Delivered
+ORD00611,2023-06-02 12:00:00,Aurangabad,South Indian,Dunzo,Credit Card,Sunny,752.16,85,3,15.6,1,Delivered
+ORD00612,2023-06-02 18:00:00,Pune,Continental,Dunzo,Cash on Delivery,Cloudy,899.63,15,2,5.7,0,Delayed
+ORD00613,2023-06-03 00:00:00,Nashik,Desserts,Zomato,Credit Card,Sunny,525.64,72,5,13.9,0,Delivered
+ORD00614,2023-06-03 06:00:00,Pune,Indian,Dunzo,Debit Card,Cloudy,545.35,20,3,27.1,1,Delivered
+ORD00615,2023-06-03 12:00:00,Thane,Continental,Zomato,UPI,Sunny,1445.62,84,4,1.5,0,Delivered
+ORD00616,2023-06-03 18:00:00,Nagpur,Italian,Dunzo,UPI,Rainy,1348.4,58,4,25.9,0,Delivered
+ORD00617,2023-06-04 00:00:00,Mumbai,Mughlai,Zomato,Cash on Delivery,Sunny,1288.85,86,5,10.2,0,Delivered
+ORD00618,2023-06-04 06:00:00,Solapur,Indian,Uber Eats,UPI,Rainy,668.42,38,4,27.0,0,Cancelled
+ORD00619,2023-06-04 12:00:00,Kolhapur,Continental,Uber Eats,Cash on Delivery,Rainy,119.18,33,4,28.2,1,Delivered
+ORD00620,2023-06-04 18:00:00,Nagpur,South Indian,Uber Eats,Cash on Delivery,Windy,212.31,32,3,20.1,0,Cancelled
+ORD00621,2023-06-05 00:00:00,Nashik,South Indian,Uber Eats,Cash on Delivery,Rainy,537.07,44,4,19.9,0,Delivered
+ORD00622,2023-06-05 06:00:00,Pune,Chinese,Uber Eats,UPI,Rainy,122.04,56,5,13.6,0,Delivered
+ORD00623,2023-06-05 12:00:00,Kolhapur,Continental,Dunzo,Cash on Delivery,Sunny,124.01,47,5,25.1,0,Pending
+ORD00624,2023-06-05 18:00:00,Pune,Fast Food,Dunzo,UPI,Cloudy,1383.24,88,3,28.8,0,Delivered
+ORD00625,2023-06-06 00:00:00,Aurangabad,Continental,Dunzo,Cash on Delivery,Windy,1088.62,26,1,23.3,1,Delivered
+ORD00626,2023-06-06 06:00:00,Pune,Mughlai,Zomato,Wallet,Rainy,532.54,41,2,18.7,0,Delivered
+ORD00627,2023-06-06 12:00:00,Aurangabad,Indian,Zomato,Cash on Delivery,Windy,285.7,53,4,18.2,1,Delivered
+ORD00628,2023-06-06 18:00:00,Thane,Indian,Zomato,Credit Card,Sunny,816.29,23,5,25.5,1,Delivered
+ORD00629,2023-06-07 00:00:00,Kolhapur,Mughlai,Zomato,Cash on Delivery,Rainy,107.48,35,1,16.2,1,Delivered
+ORD00630,2023-06-07 06:00:00,Kolhapur,Continental,Uber Eats,Debit Card,Sunny,1413.78,43,4,24.1,0,Delivered
+ORD00631,2023-06-07 12:00:00,Mumbai,Mughlai,Uber Eats,Cash on Delivery,Windy,680.74,47,3,15.3,0,Delivered
+ORD00632,2023-06-07 18:00:00,Nashik,Italian,Uber Eats,Credit Card,Sunny,663.27,76,2,1.9,1,Delivered
+ORD00633,2023-06-08 00:00:00,Aurangabad,Desserts,Swiggy,Credit Card,Windy,646.83,29,4,11.5,1,Cancelled
+ORD00634,2023-06-08 06:00:00,Mumbai,Mughlai,Dunzo,UPI,Sunny,197.06,16,3,13.3,1,Cancelled
+ORD00635,2023-06-08 12:00:00,Pune,South Indian,Zomato,Wallet,Windy,993.65,66,4,4.2,1,Delivered
+ORD00636,2023-06-08 18:00:00,Pune,Mughlai,Zomato,Cash on Delivery,Cloudy,1126.21,58,5,3.1,1,Delayed
+ORD00637,2023-06-09 00:00:00,Mumbai,Indian,Uber Eats,UPI,Sunny,1046.58,68,4,16.1,1,Delivered
+ORD00638,2023-06-09 06:00:00,Kolhapur,South Indian,Zomato,Wallet,Sunny,293.81,32,2,2.6,1,Pending
+ORD00639,2023-06-09 12:00:00,Pune,Indian,Zomato,Cash on Delivery,Cloudy,910.38,17,5,9.1,0,Delivered
+ORD00640,2023-06-09 18:00:00,Solapur,Chinese,Dunzo,Debit Card,Cloudy,897.28,21,4,22.3,1,Delivered
+ORD00641,2023-06-10 00:00:00,Thane,Fast Food,Uber Eats,Cash on Delivery,Sunny,1315.78,57,5,28.9,1,Cancelled
+ORD00642,2023-06-10 06:00:00,Thane,Indian,Dunzo,Credit Card,Cloudy,630.78,52,2,21.5,0,Delivered
+ORD00643,2023-06-10 12:00:00,Solapur,South Indian,Swiggy,Credit Card,Rainy,620.08,51,1,29.8,1,Delivered
+ORD00644,2023-06-10 18:00:00,Mumbai,Chinese,Swiggy,Debit Card,Windy,965.94,72,1,21.0,1,Cancelled
+ORD00645,2023-06-11 00:00:00,Solapur,Indian,Swiggy,UPI,Windy,986.3,47,3,8.8,1,Cancelled
+ORD00646,2023-06-11 06:00:00,Aurangabad,Italian,Uber Eats,Wallet,Windy,757.0,73,4,20.2,1,Delayed
+ORD00647,2023-06-11 12:00:00,Aurangabad,Mughlai,Zomato,Cash on Delivery,Rainy,720.28,25,5,21.1,0,Delivered
+ORD00648,2023-06-11 18:00:00,Mumbai,Fast Food,Uber Eats,Credit Card,Cloudy,791.81,82,4,11.2,1,Delivered
+ORD00649,2023-06-12 00:00:00,Solapur,Indian,Uber Eats,UPI,Cloudy,1305.46,82,3,0.5,1,Delivered
+ORD00650,2023-06-12 06:00:00,Aurangabad,Chinese,Zomato,Debit Card,Sunny,745.63,36,4,21.1,1,Delivered
+ORD00651,2023-06-12 12:00:00,Kolhapur,Italian,Dunzo,Credit Card,Cloudy,1415.9,80,2,0.7,0,Delivered
+ORD00652,2023-06-12 18:00:00,Solapur,Continental,Swiggy,Debit Card,Sunny,805.61,58,4,18.9,0,Delivered
+ORD00653,2023-06-13 00:00:00,Kolhapur,Chinese,Dunzo,Cash on Delivery,Rainy,1428.88,20,4,4.9,1,Delivered
+ORD00654,2023-06-13 06:00:00,Aurangabad,Mughlai,Swiggy,Wallet,Windy,1265.96,56,5,17.0,0,Delivered
+ORD00655,2023-06-13 12:00:00,Thane,Chinese,Uber Eats,Credit Card,Windy,607.4,39,5,15.1,0,Cancelled
+ORD00656,2023-06-13 18:00:00,Aurangabad,Italian,Swiggy,Credit Card,Windy,1309.1,71,3,0.4,1,Delayed
+ORD00657,2023-06-14 00:00:00,Kolhapur,Chinese,Uber Eats,Cash on Delivery,Cloudy,254.09,69,4,10.9,0,Cancelled
+ORD00658,2023-06-14 06:00:00,Nagpur,Italian,Dunzo,UPI,Sunny,1395.07,30,5,18.0,0,Cancelled
+ORD00659,2023-06-14 12:00:00,Nashik,Indian,Uber Eats,Wallet,Sunny,984.3,28,5,25.5,0,Delivered
+ORD00660,2023-06-14 18:00:00,Pune,Desserts,Dunzo,Credit Card,Rainy,176.15,53,4,26.7,0,Delayed
+ORD00661,2023-06-15 00:00:00,Solapur,Italian,Zomato,Wallet,Cloudy,1001.96,42,5,14.5,1,Delivered
+ORD00662,2023-06-15 06:00:00,Nagpur,Italian,Zomato,Credit Card,Rainy,1463.95,65,2,21.9,0,Pending
+ORD00663,2023-06-15 12:00:00,Aurangabad,Fast Food,Zomato,Wallet,Sunny,197.72,63,5,9.5,0,Delayed
+ORD00664,2023-06-15 18:00:00,Thane,Italian,Uber Eats,Debit Card,Sunny,876.56,23,2,10.3,1,Delayed
+ORD00665,2023-06-16 00:00:00,Mumbai,Italian,Zomato,Credit Card,Windy,1146.91,72,4,5.8,1,Delivered
+ORD00666,2023-06-16 06:00:00,Aurangabad,Continental,Swiggy,Wallet,Cloudy,1234.36,59,5,16.9,1,Delivered
+ORD00667,2023-06-16 12:00:00,Thane,Desserts,Dunzo,UPI,Sunny,679.36,36,3,9.4,0,Delivered
+ORD00668,2023-06-16 18:00:00,Nashik,Indian,Dunzo,Debit Card,Windy,385.83,46,4,2.5,0,Delivered
+ORD00669,2023-06-17 00:00:00,Aurangabad,Mughlai,Swiggy,Debit Card,Cloudy,159.28,83,3,20.6,1,Delivered
+ORD00670,2023-06-17 06:00:00,Kolhapur,Fast Food,Uber Eats,UPI,Rainy,911.62,83,5,21.2,0,Delivered
+ORD00671,2023-06-17 12:00:00,Mumbai,Continental,Uber Eats,Wallet,Cloudy,734.08,56,5,10.8,1,Delivered
+ORD00672,2023-06-17 18:00:00,Thane,South Indian,Dunzo,Cash on Delivery,Cloudy,1428.24,67,5,2.3,0,Delivered
+ORD00673,2023-06-18 00:00:00,Thane,Desserts,Zomato,UPI,Sunny,184.85,73,4,12.8,0,Delivered
+ORD00674,2023-06-18 06:00:00,Thane,Indian,Uber Eats,Wallet,Sunny,1059.55,88,5,13.3,1,Delivered
+ORD00675,2023-06-18 12:00:00,Nashik,Indian,Uber Eats,UPI,Cloudy,134.95,53,4,20.1,1,Delivered
+ORD00676,2023-06-18 18:00:00,Aurangabad,South Indian,Swiggy,UPI,Sunny,340.01,29,4,9.5,1,Delivered
+ORD00677,2023-06-19 00:00:00,Nashik,Mughlai,Swiggy,Credit Card,Sunny,735.01,85,5,20.5,0,Delivered
+ORD00678,2023-06-19 06:00:00,Solapur,Italian,Zomato,Wallet,Sunny,736.82,43,4,26.1,0,Delayed
+ORD00679,2023-06-19 12:00:00,Pune,Continental,Uber Eats,Cash on Delivery,Windy,1059.98,17,2,7.1,1,Delivered
+ORD00680,2023-06-19 18:00:00,Pune,Chinese,Uber Eats,Credit Card,Windy,1374.3,24,2,29.4,1,Delivered
+ORD00681,2023-06-20 00:00:00,Solapur,Fast Food,Swiggy,UPI,Cloudy,994.65,43,2,11.6,0,Delivered
+ORD00682,2023-06-20 06:00:00,Aurangabad,Chinese,Uber Eats,UPI,Sunny,1434.95,49,5,8.0,0,Delivered
+ORD00683,2023-06-20 12:00:00,Kolhapur,South Indian,Dunzo,UPI,Windy,1334.26,20,4,12.6,0,Delivered
+ORD00684,2023-06-20 18:00:00,Nashik,Indian,Swiggy,Wallet,Cloudy,918.3,26,5,2.8,1,Delivered
+ORD00685,2023-06-21 00:00:00,Mumbai,Mughlai,Zomato,Wallet,Sunny,1267.31,52,4,3.8,1,Delivered
+ORD00686,2023-06-21 06:00:00,Thane,Indian,Swiggy,Credit Card,Rainy,999.61,33,3,12.4,1,Delivered
+ORD00687,2023-06-21 12:00:00,Thane,Fast Food,Uber Eats,Cash on Delivery,Sunny,209.98,81,3,22.9,0,Delivered
+ORD00688,2023-06-21 18:00:00,Aurangabad,Indian,Zomato,Credit Card,Sunny,1136.79,22,5,27.0,1,Delivered
+ORD00689,2023-06-22 00:00:00,Kolhapur,Indian,Swiggy,Debit Card,Windy,232.87,22,4,19.9,0,Delivered
+ORD00690,2023-06-22 06:00:00,Pune,Fast Food,Dunzo,UPI,Cloudy,931.72,61,5,3.2,1,Delivered
+ORD00691,2023-06-22 12:00:00,Pune,Continental,Dunzo,UPI,Cloudy,1083.7,18,4,20.2,1,Delivered
+ORD00692,2023-06-22 18:00:00,Thane,Continental,Swiggy,UPI,Windy,193.14,65,4,19.1,0,Delivered
+ORD00693,2023-06-23 00:00:00,Aurangabad,Fast Food,Dunzo,Credit Card,Sunny,423.11,81,4,24.2,0,Delivered
+ORD00694,2023-06-23 06:00:00,Nashik,Mughlai,Dunzo,Credit Card,Rainy,1381.94,59,5,24.8,0,Pending
+ORD00695,2023-06-23 12:00:00,Pune,South Indian,Dunzo,UPI,Sunny,962.84,22,5,26.0,0,Delivered
+ORD00696,2023-06-23 18:00:00,Nashik,Desserts,Zomato,Credit Card,Sunny,444.8,30,1,12.4,1,Delivered
+ORD00697,2023-06-24 00:00:00,Kolhapur,Indian,Dunzo,Wallet,Rainy,1066.95,81,4,20.9,1,Pending
+ORD00698,2023-06-24 06:00:00,Pune,Mughlai,Dunzo,Wallet,Windy,935.49,23,4,8.0,1,Delivered
+ORD00699,2023-06-24 12:00:00,Pune,Indian,Dunzo,Credit Card,Cloudy,802.21,74,5,30.0,1,Delivered
+ORD00700,2023-06-24 18:00:00,Nagpur,Desserts,Zomato,UPI,Windy,1466.66,85,3,5.3,1,Delayed
+ORD00701,2023-06-25 00:00:00,Pune,South Indian,Swiggy,Credit Card,Windy,1056.84,29,5,0.3,0,Cancelled
+ORD00702,2023-06-25 06:00:00,Solapur,Continental,Uber Eats,Credit Card,Sunny,625.62,85,5,4.5,0,Delivered
+ORD00703,2023-06-25 12:00:00,Mumbai,Mughlai,Dunzo,Credit Card,Cloudy,1220.1,55,3,23.3,1,Cancelled
+ORD00704,2023-06-25 18:00:00,Solapur,Italian,Swiggy,Debit Card,Cloudy,1338.42,36,5,13.4,0,Cancelled
+ORD00705,2023-06-26 00:00:00,Aurangabad,Italian,Dunzo,Wallet,Windy,275.31,38,2,13.4,1,Delivered
+ORD00706,2023-06-26 06:00:00,Aurangabad,Desserts,Zomato,Cash on Delivery,Rainy,380.77,58,2,28.7,0,Pending
+ORD00707,2023-06-26 12:00:00,Nashik,Italian,Swiggy,Cash on Delivery,Windy,402.72,15,2,27.6,1,Delivered
+ORD00708,2023-06-26 18:00:00,Solapur,Continental,Zomato,Debit Card,Rainy,1067.7,24,2,9.3,1,Delivered
+ORD00709,2023-06-27 00:00:00,Solapur,Desserts,Dunzo,Credit Card,Cloudy,944.26,86,5,6.3,0,Delayed
+ORD00710,2023-06-27 06:00:00,Solapur,Continental,Dunzo,Debit Card,Windy,966.59,70,2,25.5,0,Cancelled
+ORD00711,2023-06-27 12:00:00,Kolhapur,South Indian,Zomato,Debit Card,Sunny,1417.08,64,3,27.2,1,Delivered
+ORD00712,2023-06-27 18:00:00,Pune,Indian,Uber Eats,UPI,Windy,1186.28,26,2,16.2,0,Delivered
+ORD00713,2023-06-28 00:00:00,Mumbai,South Indian,Zomato,Wallet,Cloudy,279.11,74,3,18.9,0,Delivered
+ORD00714,2023-06-28 06:00:00,Nashik,South Indian,Dunzo,Cash on Delivery,Sunny,586.51,40,2,7.7,1,Delivered
+ORD00715,2023-06-28 12:00:00,Solapur,Continental,Zomato,Credit Card,Sunny,709.55,55,4,24.0,0,Delivered
+ORD00716,2023-06-28 18:00:00,Solapur,Desserts,Uber Eats,Cash on Delivery,Rainy,654.35,50,2,19.0,1,Delayed
+ORD00717,2023-06-29 00:00:00,Nagpur,Desserts,Zomato,Cash on Delivery,Sunny,1037.03,37,5,15.1,1,Pending
+ORD00718,2023-06-29 06:00:00,Nashik,Italian,Uber Eats,Wallet,Sunny,1348.65,57,5,1.8,0,Delivered
+ORD00719,2023-06-29 12:00:00,Solapur,Chinese,Uber Eats,Cash on Delivery,Windy,528.47,20,1,27.5,1,Delivered
+ORD00720,2023-06-29 18:00:00,Nashik,Indian,Zomato,Cash on Delivery,Cloudy,872.63,83,5,18.5,1,Delivered
+ORD00721,2023-06-30 00:00:00,Pune,Continental,Zomato,Debit Card,Rainy,1205.17,57,1,5.8,0,Delivered
+ORD00722,2023-06-30 06:00:00,Nagpur,Italian,Swiggy,Wallet,Windy,682.71,39,3,18.2,0,Delivered
+ORD00723,2023-06-30 12:00:00,Nashik,Mughlai,Dunzo,UPI,Sunny,335.37,32,1,20.3,0,Delivered
+ORD00724,2023-06-30 18:00:00,Mumbai,Chinese,Uber Eats,Credit Card,Sunny,764.93,76,3,15.8,0,Delivered
+ORD00725,2023-07-01 00:00:00,Mumbai,Chinese,Swiggy,Cash on Delivery,Rainy,177.31,27,4,21.5,0,Delivered
+ORD00726,2023-07-01 06:00:00,Aurangabad,Continental,Zomato,Credit Card,Cloudy,1419.34,57,5,17.4,0,Delivered
+ORD00727,2023-07-01 12:00:00,Nagpur,Fast Food,Dunzo,UPI,Rainy,204.75,42,3,28.4,0,Delivered
+ORD00728,2023-07-01 18:00:00,Nagpur,Indian,Swiggy,Credit Card,Windy,713.84,32,5,1.6,1,Delivered
+ORD00729,2023-07-02 00:00:00,Aurangabad,Chinese,Uber Eats,UPI,Rainy,841.83,73,3,3.2,1,Delivered
+ORD00730,2023-07-02 06:00:00,Nashik,Continental,Swiggy,Debit Card,Sunny,1479.43,74,5,5.2,1,Delivered
+ORD00731,2023-07-02 12:00:00,Nagpur,Continental,Uber Eats,Cash on Delivery,Windy,332.43,77,3,20.7,1,Delivered
+ORD00732,2023-07-02 18:00:00,Mumbai,Italian,Zomato,UPI,Sunny,260.2,71,2,19.4,1,Delivered
+ORD00733,2023-07-03 00:00:00,Mumbai,Mughlai,Dunzo,Credit Card,Cloudy,112.19,65,3,26.8,1,Cancelled
+ORD00734,2023-07-03 06:00:00,Solapur,Fast Food,Dunzo,Cash on Delivery,Sunny,317.8,70,3,22.0,1,Delivered
+ORD00735,2023-07-03 12:00:00,Pune,Indian,Dunzo,Debit Card,Sunny,390.18,41,4,15.3,0,Delivered
+ORD00736,2023-07-03 18:00:00,Nagpur,Desserts,Zomato,Cash on Delivery,Rainy,982.81,46,5,29.8,1,Delivered
+ORD00737,2023-07-04 00:00:00,Nashik,South Indian,Uber Eats,UPI,Sunny,407.59,23,2,8.0,0,Delivered
+ORD00738,2023-07-04 06:00:00,Aurangabad,Mughlai,Zomato,Debit Card,Windy,128.73,82,5,25.0,0,Delivered
+ORD00739,2023-07-04 12:00:00,Aurangabad,Mughlai,Dunzo,Credit Card,Windy,1257.27,60,4,12.8,1,Delayed
+ORD00740,2023-07-04 18:00:00,Nashik,Italian,Zomato,Debit Card,Cloudy,611.83,81,5,19.5,0,Cancelled
+ORD00741,2023-07-05 00:00:00,Kolhapur,Desserts,Zomato,Debit Card,Windy,595.18,40,3,21.8,0,Delayed
+ORD00742,2023-07-05 06:00:00,Thane,Chinese,Zomato,Wallet,Rainy,523.47,22,4,19.0,1,Delivered
+ORD00743,2023-07-05 12:00:00,Pune,Chinese,Uber Eats,Debit Card,Cloudy,1465.52,20,5,4.2,1,Delivered
+ORD00744,2023-07-05 18:00:00,Aurangabad,Italian,Swiggy,Debit Card,Windy,338.16,38,4,13.3,1,Delivered
+ORD00745,2023-07-06 00:00:00,Nagpur,Continental,Swiggy,Cash on Delivery,Rainy,1357.53,62,4,16.8,1,Delivered
+ORD00746,2023-07-06 06:00:00,Pune,Chinese,Zomato,Credit Card,Windy,1187.52,59,2,25.5,0,Delivered
+ORD00747,2023-07-06 12:00:00,Nagpur,Fast Food,Swiggy,Cash on Delivery,Windy,207.07,27,3,13.3,0,Delivered
+ORD00748,2023-07-06 18:00:00,Kolhapur,Indian,Swiggy,Cash on Delivery,Sunny,1481.42,83,4,27.6,1,Cancelled
+ORD00749,2023-07-07 00:00:00,Mumbai,Mughlai,Zomato,UPI,Windy,479.91,39,5,13.2,0,Delivered
+ORD00750,2023-07-07 06:00:00,Pune,Mughlai,Zomato,Cash on Delivery,Windy,238.02,34,2,16.5,1,Delivered
+ORD00751,2023-07-07 12:00:00,Solapur,Fast Food,Dunzo,Wallet,Rainy,1261.04,80,4,23.9,0,Cancelled
+ORD00752,2023-07-07 18:00:00,Aurangabad,Desserts,Swiggy,Wallet,Rainy,1089.35,88,4,17.5,0,Cancelled
+ORD00753,2023-07-08 00:00:00,Pune,Chinese,Uber Eats,UPI,Sunny,964.11,59,4,28.8,1,Delivered
+ORD00754,2023-07-08 06:00:00,Pune,Mughlai,Zomato,Credit Card,Windy,318.37,61,4,19.8,1,Cancelled
+ORD00755,2023-07-08 12:00:00,Pune,South Indian,Dunzo,Credit Card,Sunny,769.89,77,5,15.7,1,Pending
+ORD00756,2023-07-08 18:00:00,Thane,Desserts,Uber Eats,Cash on Delivery,Windy,1192.78,69,3,0.7,0,Delivered
+ORD00757,2023-07-09 00:00:00,Pune,Indian,Swiggy,Cash on Delivery,Cloudy,525.07,89,5,12.4,0,Delivered
+ORD00758,2023-07-09 06:00:00,Nagpur,Indian,Dunzo,Cash on Delivery,Cloudy,536.37,33,3,9.0,0,Delivered
+ORD00759,2023-07-09 12:00:00,Mumbai,Mughlai,Zomato,Credit Card,Sunny,104.4,49,3,22.4,0,Delivered
+ORD00760,2023-07-09 18:00:00,Kolhapur,Italian,Uber Eats,Debit Card,Sunny,343.94,67,3,6.2,0,Delivered
+ORD00761,2023-07-10 00:00:00,Nashik,Desserts,Zomato,Wallet,Sunny,1325.57,40,2,6.2,0,Delayed
+ORD00762,2023-07-10 06:00:00,Pune,Mughlai,Swiggy,Debit Card,Rainy,718.45,28,3,5.7,1,Cancelled
+ORD00763,2023-07-10 12:00:00,Aurangabad,Italian,Uber Eats,Debit Card,Rainy,1477.93,59,2,3.8,0,Cancelled
+ORD00764,2023-07-10 18:00:00,Pune,Mughlai,Swiggy,Credit Card,Rainy,653.99,58,5,9.3,1,Delayed
+ORD00765,2023-07-11 00:00:00,Aurangabad,South Indian,Swiggy,Debit Card,Sunny,1101.26,79,2,26.6,1,Pending
+ORD00766,2023-07-11 06:00:00,Nagpur,Desserts,Dunzo,UPI,Windy,494.69,65,5,23.2,0,Delivered
+ORD00767,2023-07-11 12:00:00,Aurangabad,Continental,Zomato,Cash on Delivery,Cloudy,609.33,57,1,22.1,0,Delivered
+ORD00768,2023-07-11 18:00:00,Solapur,Indian,Uber Eats,UPI,Sunny,367.02,37,5,23.9,0,Delivered
+ORD00769,2023-07-12 00:00:00,Nashik,Mughlai,Swiggy,Wallet,Rainy,585.89,70,5,8.1,1,Delivered
+ORD00770,2023-07-12 06:00:00,Mumbai,South Indian,Swiggy,Cash on Delivery,Rainy,866.13,33,1,26.6,0,Delivered
+ORD00771,2023-07-12 12:00:00,Aurangabad,Italian,Uber Eats,Debit Card,Sunny,1488.48,69,5,4.1,0,Delivered
+ORD00772,2023-07-12 18:00:00,Aurangabad,Italian,Swiggy,Wallet,Sunny,1029.88,74,4,10.1,1,Delayed
+ORD00773,2023-07-13 00:00:00,Mumbai,Indian,Dunzo,Cash on Delivery,Rainy,378.94,73,5,17.6,0,Delivered
+ORD00774,2023-07-13 06:00:00,Nashik,Fast Food,Dunzo,Debit Card,Windy,162.95,47,4,3.1,1,Cancelled
+ORD00775,2023-07-13 12:00:00,Pune,Mughlai,Dunzo,UPI,Rainy,276.9,33,4,21.9,1,Delivered
+ORD00776,2023-07-13 18:00:00,Aurangabad,Desserts,Dunzo,Cash on Delivery,Rainy,887.58,42,5,11.6,1,Delivered
+ORD00777,2023-07-14 00:00:00,Mumbai,Chinese,Swiggy,Debit Card,Sunny,1171.22,66,4,23.5,0,Delivered
+ORD00778,2023-07-14 06:00:00,Solapur,Italian,Uber Eats,UPI,Windy,1416.59,63,1,14.8,1,Pending
+ORD00779,2023-07-14 12:00:00,Solapur,Desserts,Uber Eats,Wallet,Rainy,122.15,51,5,5.4,1,Delivered
+ORD00780,2023-07-14 18:00:00,Nagpur,Desserts,Uber Eats,Wallet,Rainy,831.86,40,4,22.0,0,Delivered
+ORD00781,2023-07-15 00:00:00,Mumbai,Continental,Uber Eats,Wallet,Cloudy,759.21,54,4,7.6,0,Delivered
+ORD00782,2023-07-15 06:00:00,Nagpur,Desserts,Zomato,Wallet,Sunny,1018.48,52,1,14.7,0,Delivered
+ORD00783,2023-07-15 12:00:00,Solapur,Desserts,Uber Eats,Credit Card,Cloudy,883.41,68,4,2.3,1,Delivered
+ORD00784,2023-07-15 18:00:00,Nashik,Continental,Zomato,Cash on Delivery,Cloudy,1061.85,36,5,18.5,1,Delivered
+ORD00785,2023-07-16 00:00:00,Pune,Italian,Zomato,Cash on Delivery,Rainy,1021.32,30,3,20.0,1,Delivered
+ORD00786,2023-07-16 06:00:00,Mumbai,Desserts,Dunzo,Credit Card,Sunny,263.82,42,4,11.4,1,Delivered
+ORD00787,2023-07-16 12:00:00,Kolhapur,Fast Food,Zomato,Debit Card,Windy,1219.61,49,4,28.6,0,Delivered
+ORD00788,2023-07-16 18:00:00,Solapur,Fast Food,Swiggy,Debit Card,Rainy,272.53,74,5,26.2,0,Delivered
+ORD00789,2023-07-17 00:00:00,Solapur,South Indian,Zomato,Wallet,Windy,1077.94,59,4,21.2,1,Delivered
+ORD00790,2023-07-17 06:00:00,Kolhapur,Continental,Dunzo,UPI,Windy,682.6,60,3,21.4,1,Delivered
+ORD00791,2023-07-17 12:00:00,Thane,South Indian,Zomato,Debit Card,Sunny,819.39,86,5,7.6,0,Delivered
+ORD00792,2023-07-17 18:00:00,Solapur,Continental,Swiggy,UPI,Cloudy,1364.62,69,4,19.7,1,Delivered
+ORD00793,2023-07-18 00:00:00,Aurangabad,Mughlai,Swiggy,Cash on Delivery,Sunny,1345.84,40,2,5.9,1,Delivered
+ORD00794,2023-07-18 06:00:00,Nashik,Mughlai,Swiggy,UPI,Windy,1245.0,39,2,4.3,1,Delivered
+ORD00795,2023-07-18 12:00:00,Mumbai,Desserts,Dunzo,Cash on Delivery,Rainy,814.21,79,4,30.0,1,Delivered
+ORD00796,2023-07-18 18:00:00,Kolhapur,Chinese,Dunzo,Credit Card,Windy,1130.74,20,3,18.7,1,Delayed
+ORD00797,2023-07-19 00:00:00,Aurangabad,Mughlai,Uber Eats,Credit Card,Rainy,818.06,37,3,12.9,0,Delivered
+ORD00798,2023-07-19 06:00:00,Kolhapur,Chinese,Dunzo,Wallet,Rainy,1317.45,78,5,8.6,1,Delivered
+ORD00799,2023-07-19 12:00:00,Mumbai,Mughlai,Swiggy,Debit Card,Sunny,663.89,57,2,18.1,0,Delivered
+ORD00800,2023-07-19 18:00:00,Nagpur,Indian,Swiggy,Wallet,Windy,1458.33,37,5,1.5,1,Pending
+ORD00801,2023-07-20 00:00:00,Mumbai,Mughlai,Dunzo,Cash on Delivery,Cloudy,1405.25,44,3,2.8,0,Delivered
+ORD00802,2023-07-20 06:00:00,Thane,South Indian,Zomato,Wallet,Windy,1138.24,32,5,1.0,1,Delivered
+ORD00803,2023-07-20 12:00:00,Mumbai,Italian,Dunzo,UPI,Windy,491.18,35,5,15.0,0,Delayed
+ORD00804,2023-07-20 18:00:00,Mumbai,Desserts,Dunzo,Cash on Delivery,Cloudy,284.32,71,1,18.0,0,Delayed
+ORD00805,2023-07-21 00:00:00,Thane,South Indian,Swiggy,Credit Card,Sunny,1296.58,37,4,1.9,0,Delivered
+ORD00806,2023-07-21 06:00:00,Nashik,Italian,Uber Eats,Debit Card,Windy,331.42,59,2,21.6,1,Delivered
+ORD00807,2023-07-21 12:00:00,Solapur,Fast Food,Swiggy,Cash on Delivery,Windy,1295.97,58,5,6.9,1,Cancelled
+ORD00808,2023-07-21 18:00:00,Mumbai,South Indian,Uber Eats,Cash on Delivery,Rainy,787.07,61,5,20.6,0,Delivered
+ORD00809,2023-07-22 00:00:00,Thane,Fast Food,Swiggy,UPI,Windy,669.18,54,4,29.5,1,Delivered
+ORD00810,2023-07-22 06:00:00,Aurangabad,Chinese,Dunzo,Debit Card,Cloudy,1364.47,65,4,20.7,1,Delivered
+ORD00811,2023-07-22 12:00:00,Nagpur,Chinese,Swiggy,Credit Card,Rainy,945.39,56,3,26.5,1,Cancelled
+ORD00812,2023-07-22 18:00:00,Nagpur,Indian,Swiggy,Cash on Delivery,Sunny,907.26,21,5,28.4,0,Delivered
+ORD00813,2023-07-23 00:00:00,Mumbai,Mughlai,Swiggy,Cash on Delivery,Rainy,882.27,64,4,14.6,1,Delivered
+ORD00814,2023-07-23 06:00:00,Nashik,South Indian,Dunzo,UPI,Cloudy,619.64,62,3,21.1,1,Delayed
+ORD00815,2023-07-23 12:00:00,Nashik,Fast Food,Dunzo,Wallet,Cloudy,1199.9,20,4,25.6,1,Delivered
+ORD00816,2023-07-23 18:00:00,Aurangabad,Italian,Dunzo,Credit Card,Rainy,453.92,23,2,10.7,1,Delivered
+ORD00817,2023-07-24 00:00:00,Mumbai,Chinese,Dunzo,Debit Card,Sunny,1414.45,71,5,7.8,1,Delivered
+ORD00818,2023-07-24 06:00:00,Nagpur,Mughlai,Uber Eats,Cash on Delivery,Rainy,1351.58,45,1,28.4,1,Delayed
+ORD00819,2023-07-24 12:00:00,Nashik,Chinese,Uber Eats,Cash on Delivery,Sunny,572.47,35,4,21.8,0,Delivered
+ORD00820,2023-07-24 18:00:00,Mumbai,Italian,Zomato,Credit Card,Rainy,1121.25,54,3,6.6,0,Delivered
+ORD00821,2023-07-25 00:00:00,Kolhapur,Mughlai,Dunzo,Wallet,Cloudy,902.51,59,3,13.5,0,Delivered
+ORD00822,2023-07-25 06:00:00,Nashik,Mughlai,Uber Eats,Cash on Delivery,Windy,572.71,63,4,23.9,0,Delivered
+ORD00823,2023-07-25 12:00:00,Thane,Fast Food,Swiggy,Credit Card,Windy,1483.93,34,5,16.4,1,Delayed
+ORD00824,2023-07-25 18:00:00,Kolhapur,Fast Food,Dunzo,UPI,Sunny,135.33,31,5,19.5,1,Delivered
+ORD00825,2023-07-26 00:00:00,Solapur,South Indian,Zomato,Wallet,Sunny,453.7,42,3,22.6,1,Delivered
+ORD00826,2023-07-26 06:00:00,Nashik,South Indian,Zomato,Debit Card,Sunny,828.1,55,3,18.7,0,Delivered
+ORD00827,2023-07-26 12:00:00,Nagpur,Continental,Zomato,Cash on Delivery,Cloudy,830.73,80,5,16.2,1,Cancelled
+ORD00828,2023-07-26 18:00:00,Pune,Desserts,Swiggy,Credit Card,Rainy,924.51,39,4,22.5,0,Delivered
+ORD00829,2023-07-27 00:00:00,Kolhapur,Continental,Uber Eats,UPI,Cloudy,1152.35,72,2,21.8,0,Delivered
+ORD00830,2023-07-27 06:00:00,Solapur,Indian,Swiggy,Debit Card,Windy,972.87,55,5,18.9,0,Delivered
+ORD00831,2023-07-27 12:00:00,Aurangabad,Chinese,Dunzo,Credit Card,Sunny,940.39,20,5,10.8,1,Delivered
+ORD00832,2023-07-27 18:00:00,Aurangabad,South Indian,Zomato,Credit Card,Rainy,174.92,89,5,12.2,0,Delivered
+ORD00833,2023-07-28 00:00:00,Nagpur,Fast Food,Swiggy,Debit Card,Windy,627.14,52,5,29.1,1,Delivered
+ORD00834,2023-07-28 06:00:00,Nashik,Italian,Swiggy,UPI,Windy,424.88,20,5,3.4,0,Delivered
+ORD00835,2023-07-28 12:00:00,Mumbai,Fast Food,Uber Eats,UPI,Windy,471.52,59,2,8.1,1,Delivered
+ORD00836,2023-07-28 18:00:00,Nashik,Chinese,Uber Eats,Wallet,Cloudy,876.07,89,2,14.8,1,Cancelled
+ORD00837,2023-07-29 00:00:00,Nagpur,Continental,Zomato,Cash on Delivery,Sunny,379.31,28,4,25.1,1,Delivered
+ORD00838,2023-07-29 06:00:00,Aurangabad,Fast Food,Swiggy,Debit Card,Windy,511.53,80,4,4.9,1,Delayed
+ORD00839,2023-07-29 12:00:00,Nashik,Desserts,Swiggy,Debit Card,Sunny,431.92,54,4,8.3,1,Delivered
+ORD00840,2023-07-29 18:00:00,Aurangabad,Indian,Uber Eats,Debit Card,Cloudy,1427.9,17,4,2.0,1,Cancelled
+ORD00841,2023-07-30 00:00:00,Kolhapur,Chinese,Swiggy,UPI,Windy,1422.53,38,4,21.2,1,Pending
+ORD00842,2023-07-30 06:00:00,Solapur,Continental,Swiggy,Cash on Delivery,Cloudy,953.92,33,4,7.1,0,Delayed
+ORD00843,2023-07-30 12:00:00,Mumbai,Desserts,Swiggy,Wallet,Cloudy,1394.33,32,1,11.7,0,Pending
+ORD00844,2023-07-30 18:00:00,Kolhapur,Italian,Uber Eats,Credit Card,Sunny,1200.14,78,3,13.3,0,Delivered
+ORD00845,2023-07-31 00:00:00,Aurangabad,Continental,Zomato,Credit Card,Windy,925.93,49,4,26.7,1,Delivered
+ORD00846,2023-07-31 06:00:00,Aurangabad,Mughlai,Dunzo,Debit Card,Cloudy,109.01,76,5,12.3,1,Delivered
+ORD00847,2023-07-31 12:00:00,Pune,Desserts,Zomato,Cash on Delivery,Windy,1181.52,15,3,4.4,1,Delivered
+ORD00848,2023-07-31 18:00:00,Pune,Desserts,Dunzo,UPI,Sunny,1083.48,39,4,15.7,1,Delivered
+ORD00849,2023-08-01 00:00:00,Kolhapur,Indian,Swiggy,Cash on Delivery,Cloudy,961.36,59,5,28.9,0,Pending
+ORD00850,2023-08-01 06:00:00,Thane,Chinese,Zomato,Cash on Delivery,Sunny,1164.59,63,4,18.2,1,Delivered
+ORD00851,2023-08-01 12:00:00,Kolhapur,Italian,Dunzo,UPI,Windy,818.09,30,1,29.5,1,Delivered
+ORD00852,2023-08-01 18:00:00,Pune,Indian,Uber Eats,Debit Card,Windy,1085.72,33,4,25.2,0,Delayed
+ORD00853,2023-08-02 00:00:00,Aurangabad,Continental,Uber Eats,Cash on Delivery,Sunny,1409.24,37,3,1.1,1,Delivered
+ORD00854,2023-08-02 06:00:00,Nagpur,Indian,Zomato,Credit Card,Rainy,626.13,39,5,19.8,0,Delivered
+ORD00855,2023-08-02 12:00:00,Kolhapur,Desserts,Zomato,UPI,Cloudy,1091.37,30,2,8.6,1,Cancelled
+ORD00856,2023-08-02 18:00:00,Aurangabad,Chinese,Swiggy,Wallet,Windy,765.96,68,4,16.8,0,Delivered
+ORD00857,2023-08-03 00:00:00,Nagpur,South Indian,Zomato,Debit Card,Windy,1044.16,87,2,8.4,1,Delivered
+ORD00858,2023-08-03 06:00:00,Nagpur,Indian,Swiggy,UPI,Cloudy,1168.05,15,4,10.5,1,Delayed
+ORD00859,2023-08-03 12:00:00,Pune,Mughlai,Swiggy,Wallet,Sunny,163.63,56,4,27.7,0,Delayed
+ORD00860,2023-08-03 18:00:00,Kolhapur,Indian,Uber Eats,Wallet,Sunny,1005.24,33,3,6.2,0,Pending
+ORD00861,2023-08-04 00:00:00,Nashik,Continental,Uber Eats,Cash on Delivery,Sunny,417.44,48,4,26.2,0,Delivered
+ORD00862,2023-08-04 06:00:00,Mumbai,Continental,Dunzo,Cash on Delivery,Rainy,1038.05,69,3,0.9,1,Pending
+ORD00863,2023-08-04 12:00:00,Pune,Italian,Uber Eats,Cash on Delivery,Rainy,755.66,32,3,2.7,1,Delivered
+ORD00864,2023-08-04 18:00:00,Pune,Continental,Uber Eats,UPI,Windy,1182.97,48,4,25.6,0,Delivered
+ORD00865,2023-08-05 00:00:00,Nashik,Fast Food,Zomato,UPI,Sunny,272.76,59,3,18.9,0,Delivered
+ORD00866,2023-08-05 06:00:00,Mumbai,Chinese,Uber Eats,Debit Card,Cloudy,976.85,20,5,22.4,1,Delivered
+ORD00867,2023-08-05 12:00:00,Aurangabad,Chinese,Dunzo,Cash on Delivery,Windy,489.86,35,4,6.3,1,Delivered
+ORD00868,2023-08-05 18:00:00,Thane,South Indian,Zomato,Wallet,Cloudy,1294.17,84,4,16.1,1,Delivered
+ORD00869,2023-08-06 00:00:00,Kolhapur,South Indian,Dunzo,Credit Card,Windy,1399.74,62,1,22.1,0,Delivered
+ORD00870,2023-08-06 06:00:00,Thane,Chinese,Uber Eats,Debit Card,Rainy,1494.96,53,4,18.8,1,Delivered
+ORD00871,2023-08-06 12:00:00,Aurangabad,Mughlai,Dunzo,UPI,Windy,1214.41,45,5,14.2,1,Cancelled
+ORD00872,2023-08-06 18:00:00,Solapur,South Indian,Zomato,Debit Card,Rainy,1155.23,24,3,28.8,1,Delivered
+ORD00873,2023-08-07 00:00:00,Pune,Italian,Swiggy,Debit Card,Windy,401.7,44,5,20.3,1,Delivered
+ORD00874,2023-08-07 06:00:00,Mumbai,Continental,Dunzo,Debit Card,Sunny,570.41,32,3,27.2,1,Delivered
+ORD00875,2023-08-07 12:00:00,Pune,Chinese,Dunzo,Debit Card,Cloudy,751.96,74,5,21.9,1,Delivered
+ORD00876,2023-08-07 18:00:00,Nagpur,Desserts,Zomato,Credit Card,Sunny,1182.73,87,2,22.1,0,Delivered
+ORD00877,2023-08-08 00:00:00,Pune,South Indian,Zomato,Cash on Delivery,Windy,1380.95,29,5,2.4,1,Delivered
+ORD00878,2023-08-08 06:00:00,Pune,Chinese,Dunzo,Wallet,Windy,364.79,18,4,10.8,0,Delivered
+ORD00879,2023-08-08 12:00:00,Aurangabad,Fast Food,Uber Eats,Debit Card,Windy,1391.31,77,3,25.8,0,Delayed
+ORD00880,2023-08-08 18:00:00,Aurangabad,Indian,Dunzo,Debit Card,Rainy,1073.87,54,3,7.0,0,Delivered
+ORD00881,2023-08-09 00:00:00,Aurangabad,Continental,Zomato,Debit Card,Cloudy,955.08,23,4,3.5,1,Delivered
+ORD00882,2023-08-09 06:00:00,Thane,Chinese,Swiggy,Cash on Delivery,Cloudy,379.78,23,5,9.8,0,Delivered
+ORD00883,2023-08-09 12:00:00,Nagpur,Indian,Swiggy,UPI,Windy,177.74,40,3,6.6,0,Delivered
+ORD00884,2023-08-09 18:00:00,Solapur,South Indian,Uber Eats,UPI,Windy,895.85,18,2,27.8,0,Delivered
+ORD00885,2023-08-10 00:00:00,Solapur,Indian,Dunzo,Credit Card,Rainy,1012.12,30,4,26.0,0,Delivered
+ORD00886,2023-08-10 06:00:00,Aurangabad,Continental,Swiggy,UPI,Sunny,395.09,29,4,15.0,0,Delivered
+ORD00887,2023-08-10 12:00:00,Mumbai,Chinese,Dunzo,Debit Card,Sunny,879.04,66,4,1.8,1,Delayed
+ORD00888,2023-08-10 18:00:00,Thane,Fast Food,Zomato,Debit Card,Cloudy,1299.09,83,4,21.4,1,Delivered
+ORD00889,2023-08-11 00:00:00,Nashik,Mughlai,Swiggy,Debit Card,Rainy,1269.09,19,3,18.7,0,Delivered
+ORD00890,2023-08-11 06:00:00,Mumbai,South Indian,Uber Eats,Credit Card,Windy,1398.3,34,5,29.1,1,Cancelled
+ORD00891,2023-08-11 12:00:00,Kolhapur,Chinese,Zomato,Debit Card,Cloudy,612.24,32,4,16.8,1,Delivered
+ORD00892,2023-08-11 18:00:00,Kolhapur,Continental,Uber Eats,UPI,Rainy,545.27,16,2,10.1,0,Pending
+ORD00893,2023-08-12 00:00:00,Mumbai,South Indian,Zomato,Cash on Delivery,Sunny,1149.2,27,5,15.6,1,Delivered
+ORD00894,2023-08-12 06:00:00,Aurangabad,Italian,Swiggy,Cash on Delivery,Rainy,703.56,18,4,29.4,1,Delivered
+ORD00895,2023-08-12 12:00:00,Nashik,Indian,Uber Eats,Wallet,Sunny,222.57,56,3,20.9,0,Cancelled
+ORD00896,2023-08-12 18:00:00,Nashik,Mughlai,Uber Eats,UPI,Rainy,495.92,88,4,20.2,0,Cancelled
+ORD00897,2023-08-13 00:00:00,Thane,Continental,Zomato,Debit Card,Cloudy,686.02,75,3,7.2,1,Cancelled
+ORD00898,2023-08-13 06:00:00,Nashik,Italian,Uber Eats,Cash on Delivery,Sunny,509.52,22,4,22.3,1,Delivered
+ORD00899,2023-08-13 12:00:00,Kolhapur,Desserts,Zomato,UPI,Cloudy,565.09,81,5,22.5,0,Delayed
+ORD00900,2023-08-13 18:00:00,Nagpur,Chinese,Zomato,Cash on Delivery,Cloudy,511.29,77,2,9.5,1,Delayed
+ORD00901,2023-08-14 00:00:00,Aurangabad,Fast Food,Zomato,Debit Card,Sunny,158.1,23,4,14.5,1,Delivered
+ORD00902,2023-08-14 06:00:00,Nashik,South Indian,Zomato,Cash on Delivery,Sunny,991.93,25,5,8.8,1,Delivered
+ORD00903,2023-08-14 12:00:00,Thane,Indian,Swiggy,Wallet,Windy,936.21,56,5,7.8,1,Delivered
+ORD00904,2023-08-14 18:00:00,Kolhapur,South Indian,Zomato,Wallet,Windy,1014.74,27,4,0.8,0,Delayed
+ORD00905,2023-08-15 00:00:00,Nagpur,Mughlai,Dunzo,Cash on Delivery,Windy,369.23,50,4,8.6,1,Delivered
+ORD00906,2023-08-15 06:00:00,Pune,Chinese,Uber Eats,UPI,Cloudy,513.92,27,4,16.6,1,Delivered
+ORD00907,2023-08-15 12:00:00,Pune,South Indian,Dunzo,UPI,Cloudy,967.46,26,5,0.0,0,Delivered
+ORD00908,2023-08-15 18:00:00,Nagpur,Indian,Swiggy,UPI,Windy,939.48,51,5,8.5,1,Delivered
+ORD00909,2023-08-16 00:00:00,Kolhapur,Chinese,Dunzo,Cash on Delivery,Cloudy,808.86,88,3,26.4,1,Delivered
+ORD00910,2023-08-16 06:00:00,Thane,South Indian,Uber Eats,UPI,Cloudy,590.58,87,4,17.8,0,Delivered
+ORD00911,2023-08-16 12:00:00,Nagpur,Fast Food,Dunzo,Debit Card,Sunny,1378.1,66,4,18.2,1,Delayed
+ORD00912,2023-08-16 18:00:00,Aurangabad,Continental,Swiggy,Wallet,Sunny,575.68,85,5,12.1,0,Delivered
+ORD00913,2023-08-17 00:00:00,Aurangabad,Chinese,Zomato,Debit Card,Cloudy,737.87,16,4,20.3,0,Cancelled
+ORD00914,2023-08-17 06:00:00,Pune,Continental,Dunzo,UPI,Windy,1049.36,70,4,5.7,0,Delivered
+ORD00915,2023-08-17 12:00:00,Nashik,Desserts,Swiggy,Debit Card,Rainy,860.23,74,5,24.6,0,Delivered
+ORD00916,2023-08-17 18:00:00,Thane,Chinese,Swiggy,UPI,Windy,585.64,37,2,3.5,1,Delivered
+ORD00917,2023-08-18 00:00:00,Pune,Fast Food,Uber Eats,Cash on Delivery,Rainy,709.9,54,3,19.7,0,Delivered
+ORD00918,2023-08-18 06:00:00,Nashik,Continental,Uber Eats,Debit Card,Windy,1212.27,78,4,10.2,1,Delivered
+ORD00919,2023-08-18 12:00:00,Nashik,Italian,Dunzo,Cash on Delivery,Sunny,489.38,37,3,22.4,0,Delayed
+ORD00920,2023-08-18 18:00:00,Solapur,Indian,Zomato,Cash on Delivery,Cloudy,299.16,43,1,16.5,1,Delivered
+ORD00921,2023-08-19 00:00:00,Aurangabad,Italian,Swiggy,Credit Card,Cloudy,538.43,65,2,13.6,1,Delivered
+ORD00922,2023-08-19 06:00:00,Kolhapur,South Indian,Dunzo,UPI,Sunny,1289.35,83,4,5.1,1,Delivered
+ORD00923,2023-08-19 12:00:00,Mumbai,Fast Food,Swiggy,Wallet,Rainy,224.59,45,5,19.1,0,Delivered
+ORD00924,2023-08-19 18:00:00,Kolhapur,Italian,Swiggy,UPI,Rainy,1488.37,64,4,29.2,0,Delayed
+ORD00925,2023-08-20 00:00:00,Mumbai,Chinese,Zomato,Wallet,Rainy,857.4,34,4,24.8,0,Delivered
+ORD00926,2023-08-20 06:00:00,Nagpur,South Indian,Zomato,UPI,Sunny,1478.78,69,3,1.8,1,Delivered
+ORD00927,2023-08-20 12:00:00,Aurangabad,South Indian,Dunzo,Cash on Delivery,Rainy,1414.59,16,5,11.3,0,Delivered
+ORD00928,2023-08-20 18:00:00,Nashik,Italian,Zomato,Debit Card,Sunny,733.94,39,5,27.8,1,Delivered
+ORD00929,2023-08-21 00:00:00,Thane,Desserts,Zomato,Debit Card,Windy,377.89,27,4,15.1,1,Delivered
+ORD00930,2023-08-21 06:00:00,Mumbai,Italian,Dunzo,Credit Card,Windy,330.84,84,3,19.9,0,Delivered
+ORD00931,2023-08-21 12:00:00,Kolhapur,Desserts,Zomato,Wallet,Sunny,435.99,81,2,27.4,1,Delivered
+ORD00932,2023-08-21 18:00:00,Nashik,Fast Food,Uber Eats,Wallet,Cloudy,1094.19,72,2,26.2,1,Delivered
+ORD00933,2023-08-22 00:00:00,Mumbai,Indian,Swiggy,Wallet,Windy,482.13,89,4,15.1,1,Delivered
+ORD00934,2023-08-22 06:00:00,Mumbai,Italian,Swiggy,Cash on Delivery,Rainy,578.0,78,5,13.1,0,Cancelled
+ORD00935,2023-08-22 12:00:00,Solapur,Mughlai,Swiggy,Wallet,Sunny,728.29,83,5,10.2,0,Delivered
+ORD00936,2023-08-22 18:00:00,Mumbai,Desserts,Swiggy,Debit Card,Rainy,1378.53,73,4,21.6,0,Cancelled
+ORD00937,2023-08-23 00:00:00,Thane,Italian,Dunzo,Cash on Delivery,Rainy,365.15,74,5,8.6,1,Cancelled
+ORD00938,2023-08-23 06:00:00,Aurangabad,Continental,Swiggy,UPI,Cloudy,107.04,76,5,7.5,1,Delivered
+ORD00939,2023-08-23 12:00:00,Thane,Chinese,Swiggy,Wallet,Rainy,184.13,30,3,10.7,0,Delivered
+ORD00940,2023-08-23 18:00:00,Pune,Mughlai,Swiggy,Wallet,Cloudy,1366.67,82,4,5.3,1,Delivered
+ORD00941,2023-08-24 00:00:00,Nashik,Mughlai,Swiggy,UPI,Windy,1006.52,29,5,20.9,0,Delivered
+ORD00942,2023-08-24 06:00:00,Aurangabad,Desserts,Uber Eats,Wallet,Sunny,482.26,69,3,18.5,1,Delivered
+ORD00943,2023-08-24 12:00:00,Solapur,Continental,Swiggy,UPI,Rainy,348.07,49,5,14.5,1,Delivered
+ORD00944,2023-08-24 18:00:00,Aurangabad,Continental,Uber Eats,Cash on Delivery,Sunny,511.97,69,5,11.7,1,Delivered
+ORD00945,2023-08-25 00:00:00,Aurangabad,South Indian,Dunzo,Debit Card,Rainy,260.72,28,4,27.3,1,Delayed
+ORD00946,2023-08-25 06:00:00,Kolhapur,Desserts,Zomato,UPI,Sunny,1418.15,63,5,0.9,0,Delivered
+ORD00947,2023-08-25 12:00:00,Aurangabad,Indian,Swiggy,Credit Card,Rainy,1197.89,21,5,23.1,0,Delivered
+ORD00948,2023-08-25 18:00:00,Solapur,Chinese,Zomato,UPI,Rainy,747.35,44,4,27.1,1,Delivered
+ORD00949,2023-08-26 00:00:00,Thane,Fast Food,Zomato,Wallet,Rainy,1310.95,63,3,13.4,0,Delivered
+ORD00950,2023-08-26 06:00:00,Aurangabad,Mughlai,Dunzo,Cash on Delivery,Rainy,449.24,30,2,16.5,0,Delivered
+ORD00951,2023-08-26 12:00:00,Nagpur,Fast Food,Zomato,Cash on Delivery,Rainy,1103.97,65,3,28.3,1,Cancelled
+ORD00952,2023-08-26 18:00:00,Nashik,Italian,Uber Eats,UPI,Rainy,1298.59,86,4,6.4,0,Cancelled
+ORD00953,2023-08-27 00:00:00,Aurangabad,Italian,Zomato,Debit Card,Rainy,599.48,56,2,15.6,1,Pending
+ORD00954,2023-08-27 06:00:00,Nashik,Fast Food,Zomato,Credit Card,Rainy,1160.45,31,1,14.2,1,Delivered
+ORD00955,2023-08-27 12:00:00,Nagpur,Italian,Zomato,Cash on Delivery,Rainy,513.1,77,2,7.8,1,Delivered
+ORD00956,2023-08-27 18:00:00,Nagpur,Indian,Swiggy,Wallet,Sunny,518.4,59,5,24.6,1,Delivered
+ORD00957,2023-08-28 00:00:00,Nashik,Continental,Swiggy,Wallet,Cloudy,249.88,21,5,27.0,1,Delivered
+ORD00958,2023-08-28 06:00:00,Mumbai,Italian,Uber Eats,Debit Card,Rainy,716.08,41,5,23.5,1,Delivered
+ORD00959,2023-08-28 12:00:00,Pune,South Indian,Uber Eats,Cash on Delivery,Cloudy,1121.6,24,4,5.9,1,Delivered
+ORD00960,2023-08-28 18:00:00,Kolhapur,Italian,Swiggy,UPI,Rainy,1416.31,48,5,2.6,0,Delivered
+ORD00961,2023-08-29 00:00:00,Mumbai,Chinese,Uber Eats,Wallet,Rainy,945.32,50,5,18.2,1,Delivered
+ORD00962,2023-08-29 06:00:00,Mumbai,Indian,Swiggy,Debit Card,Sunny,1308.39,39,4,1.7,1,Delivered
+ORD00963,2023-08-29 12:00:00,Thane,Chinese,Dunzo,Cash on Delivery,Windy,1251.49,20,4,20.2,0,Delayed
+ORD00964,2023-08-29 18:00:00,Kolhapur,Chinese,Zomato,Cash on Delivery,Windy,342.68,38,2,15.9,0,Delivered
+ORD00965,2023-08-30 00:00:00,Kolhapur,South Indian,Zomato,Cash on Delivery,Sunny,780.14,32,5,19.9,1,Delayed
+ORD00966,2023-08-30 06:00:00,Mumbai,Indian,Uber Eats,Cash on Delivery,Cloudy,263.69,20,4,17.7,0,Cancelled
+ORD00967,2023-08-30 12:00:00,Aurangabad,Indian,Swiggy,Cash on Delivery,Windy,1055.01,43,4,12.7,1,Delivered
+ORD00968,2023-08-30 18:00:00,Thane,Desserts,Swiggy,Wallet,Sunny,1429.86,39,4,6.0,1,Delivered
+ORD00969,2023-08-31 00:00:00,Thane,Indian,Uber Eats,Debit Card,Sunny,291.93,69,3,9.2,0,Delivered
+ORD00970,2023-08-31 06:00:00,Nagpur,Indian,Swiggy,Cash on Delivery,Windy,1127.44,60,3,15.7,1,Cancelled
+ORD00971,2023-08-31 12:00:00,Solapur,Indian,Dunzo,Credit Card,Cloudy,985.13,38,4,19.6,0,Delivered
+ORD00972,2023-08-31 18:00:00,Kolhapur,South Indian,Zomato,Credit Card,Sunny,917.05,89,1,23.4,1,Delayed
+ORD00973,2023-09-01 00:00:00,Mumbai,Italian,Uber Eats,Debit Card,Rainy,646.17,40,5,23.0,0,Delivered
+ORD00974,2023-09-01 06:00:00,Nagpur,Desserts,Uber Eats,UPI,Cloudy,597.18,42,4,29.2,1,Cancelled
+ORD00975,2023-09-01 12:00:00,Nashik,Chinese,Swiggy,UPI,Cloudy,163.35,17,4,8.6,0,Cancelled
+ORD00976,2023-09-01 18:00:00,Pune,Indian,Uber Eats,UPI,Windy,405.07,89,4,2.1,0,Delivered
+ORD00977,2023-09-02 00:00:00,Solapur,Mughlai,Dunzo,Credit Card,Windy,121.25,52,4,10.4,0,Delivered
+ORD00978,2023-09-02 06:00:00,Solapur,Italian,Swiggy,UPI,Rainy,913.98,75,4,22.3,0,Delivered
+ORD00979,2023-09-02 12:00:00,Solapur,Italian,Swiggy,Wallet,Sunny,248.19,65,4,13.1,1,Delivered
+ORD00980,2023-09-02 18:00:00,Thane,Chinese,Swiggy,Cash on Delivery,Windy,1322.23,62,5,24.5,0,Delivered
+ORD00981,2023-09-03 00:00:00,Nashik,South Indian,Swiggy,Credit Card,Windy,832.4,35,5,16.5,1,Pending
+ORD00982,2023-09-03 06:00:00,Solapur,Fast Food,Dunzo,Debit Card,Cloudy,1079.57,68,5,27.9,1,Delivered
+ORD00983,2023-09-03 12:00:00,Nashik,Fast Food,Swiggy,Debit Card,Windy,675.2,70,3,28.4,1,Delayed
+ORD00984,2023-09-03 18:00:00,Aurangabad,Italian,Uber Eats,Cash on Delivery,Windy,884.81,73,4,2.1,1,Cancelled
+ORD00985,2023-09-04 00:00:00,Solapur,Continental,Dunzo,Credit Card,Windy,1419.72,86,5,13.7,1,Delivered
+ORD00986,2023-09-04 06:00:00,Pune,Continental,Zomato,UPI,Windy,215.83,65,4,18.3,0,Delayed
+ORD00987,2023-09-04 12:00:00,Nashik,Chinese,Zomato,UPI,Cloudy,455.51,34,2,7.7,0,Delivered
+ORD00988,2023-09-04 18:00:00,Nashik,Fast Food,Uber Eats,Wallet,Rainy,1191.98,73,4,12.2,1,Pending
+ORD00989,2023-09-05 00:00:00,Pune,Italian,Uber Eats,Wallet,Rainy,238.23,85,2,20.3,1,Delivered
+ORD00990,2023-09-05 06:00:00,Solapur,South Indian,Dunzo,UPI,Sunny,205.93,23,3,6.8,1,Delivered
+ORD00991,2023-09-05 12:00:00,Pune,Fast Food,Zomato,Debit Card,Windy,606.16,15,5,18.1,0,Delivered
+ORD00992,2023-09-05 18:00:00,Nashik,Italian,Zomato,Debit Card,Cloudy,229.04,43,4,20.9,0,Delivered
+ORD00993,2023-09-06 00:00:00,Pune,Italian,Zomato,Wallet,Sunny,919.11,77,3,2.7,0,Delivered
+ORD00994,2023-09-06 06:00:00,Nashik,Indian,Zomato,Cash on Delivery,Sunny,416.79,86,5,14.9,1,Delivered
+ORD00995,2023-09-06 12:00:00,Nashik,South Indian,Zomato,UPI,Rainy,1353.98,70,5,7.9,1,Delivered
+ORD00996,2023-09-06 18:00:00,Aurangabad,Indian,Swiggy,Wallet,Cloudy,1196.9,82,4,21.7,0,Delayed
+ORD00997,2023-09-07 00:00:00,Mumbai,Chinese,Uber Eats,Wallet,Cloudy,1079.59,49,3,5.7,0,Delivered
+ORD00998,2023-09-07 06:00:00,Nashik,Indian,Swiggy,UPI,Cloudy,963.72,17,5,26.8,1,Delivered
+ORD00999,2023-09-07 12:00:00,Solapur,Mughlai,Zomato,UPI,Rainy,1308.85,21,5,12.9,1,Delivered
+ORD01000,2023-09-07 18:00:00,Nagpur,Indian,Dunzo,Debit Card,Rainy,412.29,41,4,5.9,0,Cancelled
